@@ -1,6 +1,6 @@
 # Page Facebook Eazy88 : textes et images pour la créer (29 nov. 2026)
 
-**Statut : à créer par Lucas.** Rien n'est créé ni publié. Lucas n'a pas encore de Page Facebook (29 nov.) : c'est pour ça que la connexion Windsor.ai a échoué (« Facebook didn't provide any Pages »).
+**Statut : Page créée par Lucas le 29 nov. 2026 et reliée à Windsor.ai** (vérifié le 29 nov. : Page « Eazy88 » lisible, 0 mention J'aime). Aucun post publié pour l'instant. Avant la création, la connexion Windsor.ai échouait (« Facebook didn't provide any Pages ») faute de Page.
 
 | Fichier | Contenu |
 |---|---|

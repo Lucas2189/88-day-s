@@ -38,6 +38,7 @@ Source complète : `references/marketing-instructions/eazy88-tiktok-trend-video_
 - Marketplace (Jobs, Housing, Cars, Road trips, Insurance, Map) : **pas encore de vraies annonces** (Lucas, 7 nov. 2026). Ne pas les promouvoir.
 
 **Compte et canal.** TikTok : @eazy88llc (compte personnel, **pas de lien dans la bio** au 19 nov. : ne pas écrire « Link in bio » ; écrire « on the App Store »). Statistiques de référence dans `analytics/`. Données détaillées TikTok via le connecteur Windsor.ai (essai : 30 derniers jours ; Instagram pas encore connecté).
+Facebook : Page « Eazy88 » créée par Lucas le 29 nov. 2026 et reliée à Windsor.ai (`facebook_organic`) : lecture, publication et programmation possibles sur la Page uniquement (pas les groupes, pas le profil). Vidéos et Reels : Facebook exige un lien public vers le MP4. Chaque publication demande l'accord explicite de Lucas (règle 10). Kit de création : `exports/2026-11-29_FacebookPage/`.
 
 **Recherche avant tout choix d'angle.** Priorité aux 30 derniers jours (7 jours pour les tendances rapides). Tableau de 5 angles : angle · source (URL, date, lieu) · signal observable · problème de l'audience · lien avec une fonctionnalité confirmée · statut (*verified emerging trend* / *ongoing audience need* / *creative hypothesis*). Ne pas forcer les 88 jours ni le produit : une vidéo utile sans l'app vaut mieux qu'un pont forcé. Faire tourner les thèmes ; jamais deux vidéos fiches de paie / relevés de travail d'affilée ; démo app au maximum une fois toutes les deux semaines.
 
