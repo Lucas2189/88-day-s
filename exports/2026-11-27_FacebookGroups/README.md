@@ -10,7 +10,7 @@ Ce qui reste possible : publier et programmer sur une **Page** Facebook (pas un 
 ## Les posts
 | # | Sujet | Versions | Où | Sources |
 |---|---|---|---|---|
-| 1 | **88 → 120 jours** (à poster en premier : inscriptions le 1er déc.) | A (complète), B (courte) | Groupes WHV / 88 jours / farm work | Home Affairs, 17 nov. 2026 |
+| 1 | **88 → 120 jours** (à poster en premier : inscriptions le 1er déc.) | A (complète), B (courte) | Groupes WHV / 88 jours / farm work | Home Affairs, 17 nov. 2026 ; **mis à jour le 29 nov.** d'après la page d'inscription publiée (invitation aussi pour le 3e visa, 25 AUD, sélection au hasard, tirages des 18 janv. et 15 févr.) : `references/official-sources/2026-11-29_home-affairs_whm-registration-invitation_notes.md` |
 | 2 | Paie à la pièce | A, B | Groupes farm work / récolte | Fair Work Ombudsman, pay guide 2026 |
 | 3 | Arnaques à la chambre | A, B | Groupes logement / colocation / par ville | Scamwatch, ACCC |
 | 4 | Première semaine : TFN, employeur, super | A | Groupes « nouveaux arrivants » | ATO (vérifié le 14 et le 24 nov.) |
@@ -36,4 +36,5 @@ Noter dans `analytics/content-tracker.csv` : groupe, date, post (n° et version)
 
 ## Vérifications
 - Toutes les affirmations reprennent celles de nos vidéos et carrousels déjà vérifiés : `exports/2026-11-25_RulesChange120/README.md`, `exports/2026-11-17_PieceRates/README.md`, `exports/2026-11-17_RoomScams/README.md`, `exports/2026-11-14_FirstShiftSetup/README.md`.
-- Post 1 : revérifier la page Home Affairs le jour où vous postez (les modalités d'inscription doivent paraître avant le 1er déc.).
+- Post 1 : modalités d'inscription publiées par Home Affairs, relues le 29 nov. 2026 ; posts 1A/1B corrigés dans les trois langues. Si vous aviez déjà posté l'ancienne version, ajoutez en commentaire : l'invitation vaut aussi pour le 3e visa, l'inscription coûte 25 AUD (non remboursable) et la sélection se fait au hasard.
+- Posts programmés sur la Page Facebook Eazy88 (29 nov.) : 1A, 2A, 3A, 4A en anglais, à midi (heure d'Adélaïde) ; voir `analytics/content-tracker.csv` (fb-008 à fb-011).
