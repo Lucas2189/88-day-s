@@ -1,0 +1,166 @@
+{
+ "base": "Eazy88_TikTok_HowToRegister",
+ "header": "EAZY88 · BACKPACKER TIPS",
+ "section_gap": 0.25,
+ "end_hold": 1.2,
+ "sections": [
+  {
+   "id": "hook",
+   "kind": "hook",
+   "cues": [
+    "n01",
+    "n02"
+   ],
+   "y": 430,
+   "title_size": 120,
+   "title": [
+    "2ND OR 3RD WHV?",
+    "HOW TO REGISTER",
+    "*FOR AN INVITATION*"
+   ],
+   "chip": {
+    "text": "417 / 462 · REGISTRATIONS OPEN 1 DEC 2026",
+    "color": "muted"
+   },
+   "foot": "Home Affairs registration page · checked 29 Nov 2026"
+  },
+  {
+   "id": "s1",
+   "kind": "point",
+   "num": "1",
+   "cues": [
+    "n03",
+    "n03b"
+   ],
+   "y": 410,
+   "title": "IN\n*IMMIACCOUNT*",
+   "items": [
+    {
+     "text": "Log in to *ImmiAccount* (or create an account)",
+     "at": "n03",
+     "icon": "check"
+    },
+    {
+     "text": "*New application*, then *Visa pre-application registration*",
+     "at": "n03b",
+     "icon": "check"
+    }
+   ],
+   "foot": "Online only. You can register in or outside Australia.",
+   "foot_at": "n03"
+  },
+  {
+   "id": "s2",
+   "kind": "point",
+   "num": "2",
+   "cues": [
+    "n04",
+    "n04b",
+    "n04c"
+   ],
+   "y": 410,
+   "title": "PICK THE\n*RIGHT FORM*",
+   "items": [
+    {
+     "text": "Subclass *417* or *462*",
+     "at": "n04",
+     "icon": "check"
+    },
+    {
+     "text": "*Second* or *third* visa",
+     "at": "n04b",
+     "icon": "check"
+    },
+    {
+     "text": "Register *once* per form: duplicates *cancel all*",
+     "at": "n04c",
+     "icon": "warn",
+     "icon_color": "orange"
+    }
+   ],
+   "foot": "Not the form for a first 462 visa. UK passport holders don't need to register.",
+   "foot_at": "n04"
+  },
+  {
+   "id": "s3",
+   "kind": "point",
+   "num": "3",
+   "cues": [
+    "n05",
+    "n05b",
+    "n05c"
+   ],
+   "y": 410,
+   "title": "PAY AND\n*SUBMIT*",
+   "items": [
+    {
+     "text": "Passport + *Visa Grant Number* of your WHM visa",
+     "at": "n05",
+     "icon": "check"
+    },
+    {
+     "text": "*AUD 25* fee, non-refundable",
+     "at": "n05b",
+     "icon": "dot",
+     "icon_color": "orange"
+    },
+    {
+     "text": "A saved *draft* is not a registration",
+     "at": "n05c",
+     "icon": "warn",
+     "icon_color": "orange"
+    }
+   ],
+   "foot": "Source: immi.homeaffairs.gov.au, checked 29 Nov 2026",
+   "foot_at": "n05"
+  },
+  {
+   "id": "s4",
+   "kind": "point",
+   "num": "4",
+   "cues": [
+    "n06",
+    "n06b",
+    "n07",
+    "n07b"
+   ],
+   "y": 410,
+   "title": "AFTER YOU\n*REGISTER*",
+   "items": [
+    {
+     "text": "Random selection: first rounds *18 Jan* and *15 Feb 2027*",
+     "at": "n06",
+     "icon": "dot",
+     "icon_color": "orange"
+    },
+    {
+     "text": "If invited: apply from *1 March 2027*, within 12 months",
+     "at": "n06b",
+     "icon": "check"
+    },
+    {
+     "text": "Days done + valid application by *28 Feb 2027*: apply directly",
+     "at": "n07",
+     "icon": "check"
+    }
+   ],
+   "foot": "28 Feb deadline: 23:59 Canberra time (AEDT). An invitation doesn't guarantee a visa.",
+   "foot_at": "n06"
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "cues": [
+    "n08"
+   ],
+   "y": 330,
+   "glyph": "bookmark",
+   "title": [
+    "SAVE THIS",
+    "*FOR WHEN*",
+    "*YOU REGISTER*"
+   ],
+   "foot": "General information, not migration advice. Check immi.homeaffairs.gov.au"
+  }
+ ]
+}
