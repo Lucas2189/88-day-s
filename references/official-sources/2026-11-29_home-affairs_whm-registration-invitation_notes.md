@@ -26,3 +26,6 @@ Conséquences pour nos contenus :
 - Posts Facebook 1A/1B (EN/ES/FR) mis à jour le 29 nov. : invitation aussi pour le 3e visa, 25 AUD, sélection au hasard, tirages des 18 janv. et 15 févr., une seule inscription, heure limite du 28 févr.
 - Vidéo `exports/2026-11-25_RulesChange120/` : reste exacte (elle parle du 2e visa ; « The third visa stays at six months » est vrai).
 - Les modalités d'inscription sont publiées : la vidéo « How to register » prévue le mer. 2 déc. est possible.
+
+## Revérification du 1er déc. 2026 (10 h 30, Adélaïde)
+Les deux pages relues de nouveau : texte de la page d'inscription identique mot pour mot à la lecture du 29 nov. (seuls des identifiants techniques changent) ; page « latest news » toujours datée « Last updated: 27/11/2026 4:09 PM ». Faits de la vidéo « How to register » confirmés : AUD 25, sélection au hasard, tirages des lundis 18 janv. et 15 févr. 2027, une seule inscription par catégorie, demande dans les 12 mois, transition jusqu'au 28 févr. 2027. Je n'ai pas accès à ImmiAccount : la mise en ligne effective du formulaire n'est vérifiée que par la page officielle.
