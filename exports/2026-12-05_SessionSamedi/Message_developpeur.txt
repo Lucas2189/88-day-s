@@ -1,0 +1,34 @@
+Objet : Eazy88 · 6 demandes pour mesurer et améliorer les installations
+
+Salut,
+
+Je mets en place une stratégie pour faire venir plus de backpackers sur l'app. Côté contenu, c'est en route (TikTok, Instagram, YouTube, Page Facebook). Il me manque 6 choses côté app et App Store Connect, par ordre de priorité :
+
+1. LIENS DE CAMPAGNE APP STORE CONNECT (cette semaine, 10 min)
+Pour savoir d'où viennent les installations, un lien par canal, avec ces valeurs de campagne (ct) :
+tiktok_bio · ig_bio · fb_page · fb_groups · yt_shorts · hostel_qr
+Format : https://apps.apple.com/app/apple-store/id6759782986?pt=PROVIDER_TOKEN&ct=CAMPAIGN&mt=8
+Doc Apple : https://developer.apple.com/help/app-store-connect-analytics/acquisition/campaign-links/
+Envoie-moi les 6 liens (ou juste le provider token "pt").
+
+2. TEXTE PROMOTIONNEL (cette semaine, 2 min, sans nouvelle version)
+"Add a payslip from a photo, a PDF or your gallery. Track your 88 days and keep every payslip in one place. Free, no subscription."
+
+3. BUG DU DÉCOMPTE DES JOURS (prioritaire)
+L'avis de corentin.20 (16 juin, 1 étoile) signale une semaine de 48 h dont le lundi, le mardi, le samedi et le dimanche ne sont pas comptés. Peux-tu reproduire le cas et vérifier le calcul par rapport à la règle de Home Affairs sur le décompte des jours de travail spécifié ? C'est le seul avis écrit, et la note est à 2,0/5 : c'est ce qui freine le plus les installations.
+
+4. VERSION 1.2 AVEC LA NOUVELLE FICHE
+Quand le bug est corrigé : nouvelle version avec la nouvelle fiche App Store (nom, sous-titre, mots-clés, description, captures avec de vrais écrans et des données de démo). Texte prêt, nombre de caractères vérifié : Eazy88_AppStore_Listing_v2.txt (je te l'envoie). Option choisie : [A ou B].
+Avec cette version seulement : remise à zéro de la note (irréversible, à faire uniquement avec la version qui corrige le décompte).
+
+5. DEMANDE DE NOTE DANS L'APP
+Utiliser la demande de note native d'Apple (StoreKit, requestReview) juste après un bon moment, par exemple après l'enregistrement réussi d'une fiche de paie. Jamais au premier lancement. Apple l'affiche au maximum 3 fois par an et par utilisateur.
+
+6. COMPTEUR D'ACTIVATION (chiffres agrégés, aucune donnée personnelle)
+Chaque semaine : nombre de nouveaux comptes, et combien ont enregistré au moins une fiche de paie dans les 7 jours (idéalement aussi : un premier jour de travail ajouté). Une requête sur la base suffit pour commencer. C'est ce chiffre qui me dira si le marketing fonctionne vraiment.
+
+Bonus, à discuter : le site eazy88.com contient des formulations du type « checks whether the job counts » ou « eligible jobs ». C'est risqué pour la marque (c'est Home Affairs qui décide) : on pourrait les adoucir comme dans la nouvelle fiche App Store.
+
+Tu me dis quand tu peux caler ça ?
+Merci !
+Lucas

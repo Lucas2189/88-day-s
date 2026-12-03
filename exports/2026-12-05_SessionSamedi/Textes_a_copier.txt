@@ -1,0 +1,49 @@
+EAZY88 · SESSION DU SAMEDI 5 DÉC. · TEXTES À COPIER
+(Contenu public en anglais. Chaque bloc correspond à une étape de README.md.)
+
+======================================================================
+LIEN APP STORE (à utiliser tant que les liens de campagne n'existent pas)
+======================================================================
+https://apps.apple.com/au/app/eazy88/id6759782986
+
+Format d'un lien de campagne, une fois le "provider token" (pt) connu :
+https://apps.apple.com/app/apple-store/id6759782986?pt=PROVIDER_TOKEN&ct=CAMPAIGN&mt=8
+Valeurs de CAMPAIGN (ct) à créer : tiktok_bio · ig_bio · fb_page · fb_groups · yt_shorts · hostel_qr
+
+======================================================================
+ÉTAPE 1 · BIO TIKTOK (80 caractères max)  [59]
+======================================================================
+🎒 Free app to track your 88 days & payslips in Australia 🇦🇺
+
+Lien (champ "Links" / "Website", s'il apparaît) : le lien App Store ci-dessus
+(puis le lien de campagne ct=tiktok_bio quand il existe).
+
+======================================================================
+ÉTAPE 2 · BIO INSTAGRAM (150 caractères max)  [121]
+======================================================================
+Backpacker life in Australia 🇦🇺 Tips + laughs for working holiday makers. Free iOS app to track your 88 days & payslips 👇
+
+Lien : le lien App Store ci-dessus (puis ct=ig_bio).
+
+======================================================================
+ÉTAPE 5 · APP STORE · TEXTE PROMOTIONNEL (170 max, modifiable à tout moment)  [129]
+======================================================================
+Add a payslip from a photo, a PDF or your gallery. Track your 88 days and keep every payslip in one place. Free, no subscription.
+
+======================================================================
+ÉTAPE 5 · APP STORE · RÉPONSE À L'AVIS DE corentin.20 (16 juin)
+Choisis UNE version. L'avis est en français : la version française est plus naturelle.
+Remplace [SUPPORT EMAIL]. N'ajoute « C'est corrigé dans la version X.X » que si c'est vrai.
+======================================================================
+FR :
+Bonjour, merci d'avoir pris le temps d'écrire, et désolés pour cette mauvaise expérience. Nous regardons de près le cas d'une semaine de 48 heures dont certains jours ne sont pas comptés. Si vous voulez nous aider à vérifier, écrivez-nous à [SUPPORT EMAIL] (sans données personnelles). L'équipe Eazy88
+
+EN :
+Hi, thanks for taking the time to write, and sorry for the experience. We're looking closely at the case of a 48-hour week where some days aren't counted. If you'd like to help us check, write to us at [SUPPORT EMAIL] (no personal details needed). The Eazy88 team
+
+======================================================================
+ÉTAPE 6 · FICHE APP STORE · CHOIX À FAIRE (pour la v1.2)
+======================================================================
+Option A (recommandée) : nom "Eazy88: 88 Days Tracker" · sous-titre "Working holiday payslips"
+Option B : nom "Eazy88" · sous-titre "Track 88 days & payslips"
+Texte complet (description, mots-clés, captures) : exports/2026-11-19_AppStoreListing/Eazy88_AppStore_Listing_v2.txt
