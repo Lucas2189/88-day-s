@@ -15,6 +15,8 @@ RS = 3                                   # artwork resolution (px per world unit
 VAN_W, VAN_H = 340, 170
 SIGN_W, SIGN_H, POST = 380, 210, 135
 HORIZON = 190                            # world distance from the road line up to the horizon
+DIRT = (0xD9, 0x6E, 0x34)                # unsealed road: --sunset #F2803F mixed with 30 % --primary-dark #A0431C
+DIRT_DARK = (0xA0, 0x43, 0x1C)           # corrugations: --primary-dark
 
 
 def col_mix(a, b, e):
@@ -132,9 +134,11 @@ class Road:
     """Outback road scene. `speed(t)` in world px/s; `sky` = [(t, top, horizon, darkness), ...];
     `sun(t, top, hz)` -> (x, y, radius, colour) or None."""
 
-    def __init__(self, dur, speed, sky, sun=None, moon=(820, 120, 40), seed=3, bush_rows=(-52, 46, 60), terrain="road"):
+    def __init__(self, dur, speed, sky, sun=None, moon=(820, 120, 40), seed=3, bush_rows=(-52, 46, 60), terrain="road",
+                 dirt_from=None):
         self.dur, self.speed, self.sky_keys, self.sun, self.moon = dur, speed, sky, sun, moon
         self.terrain = terrain   # "road" (outback road) or "beach" (sea on the horizon, sand, no road)
+        self.dirt_from = dirt_from   # road only: world x where the sealed road turns into a corrugated dirt road
         n = int(round(dur * FPS))
         self.XS = np.zeros(n + 2)
         for i in range(1, n + 2):
@@ -201,15 +205,32 @@ class Road:
             if hz < H:   # the camera can be high enough to see only sky
                 d.rectangle((0, hz, W, H), fill=TOK["primary_dark"] + (255,))
                 d.rectangle((0, hz, W, min(H, hz + 10 * s)), fill=C["primary"] + (200,))
+            # sealed road up to screen x `xs`, corrugated dirt road after it (xs past the right edge = all sealed)
+            xs = W + 10 if self.dirt_from is None else vx + (self.dirt_from - X) * s
+            xs_c = max(0.0, min(float(W), xs))
+            rt, rb = gy - 34 * s, max(gy - 34 * s, min(H, gy + 26 * s))
             if gy - 34 * s < H:
-                d.rectangle((0, gy - 34 * s, W, max(gy - 34 * s, min(H, gy + 26 * s))), fill=TOK["n800"] + (255,))
-            d.line([(0, gy - 34 * s), (W, gy - 34 * s)], fill=C["muted"] + (90,), width=max(1, int(3 * s)))
+                if xs_c > 0:
+                    d.rectangle((0, rt, xs_c if xs < W + 10 else W, rb), fill=TOK["n800"] + (255,))
+                if xs_c < W:
+                    d.rectangle((xs_c, rt, W, rb), fill=DIRT + (255,))
+            if xs_c > 0:
+                d.line([(0, rt), (xs_c if xs < W + 10 else W, rt)], fill=C["muted"] + (90,), width=max(1, int(3 * s)))
             per, dash = 130, 70
             xw = math.floor((X - vx / s) / per) * per
             while vx + (xw - X) * s < W:
                 x0 = vx + (xw - X) * s
-                d.rectangle((x0, gy - 6 * s, x0 + dash * s, gy - 1 * s), fill=C["cream"] + (220,))
+                if x0 + dash * s <= xs:
+                    d.rectangle((x0, gy - 6 * s, x0 + dash * s, gy - 1 * s), fill=C["cream"] + (220,))
                 xw += per
+            if xs_c < W:   # corrugations: short diagonal ripples across the dirt
+                per = 22
+                xw = math.floor((X - vx / s) / per) * per
+                while vx + (xw - X) * s < W:
+                    x0 = vx + (xw - X) * s
+                    if x0 > xs_c:
+                        d.line([(x0, rt + 4 * s), (x0 + 9 * s, rb)], fill=DIRT_DARK + (150,), width=max(1, int(3 * s)))
+                    xw += per
             for bx, by, k in self.bushes:
                 sx = vx + (bx - X) * s
                 if -60 < sx < W + 60:

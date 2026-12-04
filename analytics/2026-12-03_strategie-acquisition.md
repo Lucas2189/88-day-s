@@ -5,6 +5,38 @@ Eazy88 est gratuit : le « retour » qu'on cherche, ce ne sont pas des ventes, c
 
 ---
 
+## Mise à jour du 4 déc. 2026 — gagner des clients, pas seulement des vues
+
+### Ce que montrent les nouvelles données (Windsor, 4 déc.)
+| Constat | Chiffre | Conséquence |
+|---|---|---|
+| **Le public est le bon** | 75 à 93 % des spectateurs des POV sont en Australie (13 POV analysés depuis le 17 nov.) | Pas besoin de changer de cible : il faut leur donner une raison et un chemin vers l'app |
+| Les sujets visa partent à l'étranger | « 120 days » : 60 % Royaume-Uni, 24 % Australie ; « Day 1 of 88 days » : 46 % Australie | Utile pour la notoriété (futurs WHV), moins pour des clients immédiats |
+| La recherche TikTok compte pour les vidéos utiles | « 120 days » : 10 % des vues viennent de la recherche ; POV : 0 à 5 % ; abonnés : 0 % | Les vidéos pratiques avec les bons mots-clés continuent de travailler après la publication |
+| Personne ne vient par les abonnés | 0 % des vues depuis l'onglet « Suivis » | Il faut des séries et une raison de suivre |
+
+### Ce qui change dans la stratégie
+1. **Recentrer l'humour sur les galères des 88 jours.** Une POV sur deux parle du travail à la ferme et des 88 jours (rangées, chaleur, supérieurs, décompte), avec la signature « free app to track your 88 days ». L'autre moitié (van, auberge) garde la portée. Ce sont les gens qui font leurs jours qui ont besoin de l'app.
+2. **Un nouvel angle produit, vérifié : les preuves.** Home Affairs demande des preuves qui couvrent « all periods you worked » (fiches de paie, relevés bancaires, attestations, etc.) et peut contacter les employeurs. Avec 120 jours à partir du 1er mars 2027, il y a encore plus à garder. C'est le lien le plus naturel avec Eazy88 (garder ses fiches de paie au même endroit), **sans jamais dire que l'app valide quoi que ce soit**. Première vidéo : `exports/2026-12-04_ProofOfWork/`.
+3. **Une série « avant le 28 février »** (janvier-février, 1 vidéo par semaine) : finir ses jours, rassembler ses preuves, déposer avant le 28 février à 23 h 59 (heure de Canberra), ou s'inscrire pour une invitation. Une série donne une raison de s'abonner (« part 2 »), et le sujet est au cœur de l'app.
+4. **Écrire pour la recherche TikTok.** Pour chaque vidéo pratique, mettre les mots que les gens tapent dans le titre à l'écran et dans la 1re ligne de la légende (« 88 days », « second year visa », « proof », « 120 days », « how to register »). Suivre la part de vues venant de la recherche dans le bilan du mercredi.
+5. **Tester les commentaires.** Les POV ont presque 0 partage et 0 commentaire. Test : une fin en question (« Your longest 'one more row'? ») sur une POV sur deux. Répondre aux commentaires, y compris en vidéo (réponse TikTok), pour créer une communauté.
+6. **Chaque contenu laisse une trace vers l'app**, sans changer le CTA principal : signature en fin de POV (déjà en place), ligne de signature dans la légende des vidéos conseils, vidéos épinglées, lien en bio dès que possible.
+7. **Le reste ne change pas :** chemin vers l'app (lien, fiche App Store, mesure) avant toute publicité.
+
+### Prochaines publications (proposition, à 18 h 30)
+| Jour | Contenu | Rôle | Fichier |
+|---|---|---|---|
+| Sam. 5 | Plage (van) | Portée | déjà prévu |
+| Dim. 6 | **Raccourci GPS** (van) | Portée, partages | `exports/2026-12-04_ShortcutPOV/` |
+| Lun. 7 | **Preuves du travail spécifié** (conseils) | Enregistrements, recherche, lien naturel avec l'app | `exports/2026-12-04_ProofOfWork/` |
+| Mar. 8 | **« One more row »** (ferme, 88 jours) | Commentaires (test) | `exports/2026-12-04_OneMoreRowPOV/` |
+| Mer. 9 | Pas de vidéo ; bilan de la semaine | Mesure | — |
+| Jeu. 10 | **Démo de l'app** si l'enregistrement d'écran arrive samedi ; sinon une POV station-service | Visites App Store | à produire |
+| Ven. 11 | POV station-service de l'outback (van) ou une nouvelle POV ferme | Portée | à produire |
+
+---
+
 ## 1. Où on en est (chiffres réels, 30 derniers jours au 3 déc.)
 
 Sources : TikTok via Windsor.ai (cache du 3 déc.), Page Facebook via Windsor.ai, fiche App Store (API publique d'Apple, 3 déc.).
