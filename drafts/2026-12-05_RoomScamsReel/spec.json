@@ -1,0 +1,69 @@
+{
+ "base": "Eazy88_TikTok_RoomScamsReel",
+ "header": "EAZY88 · BACKPACKER TIPS",
+ "sections": [
+  {
+   "id": "hook",
+   "kind": "hook",
+   "cues": ["n01", "n02"],
+   "y": 430,
+   "title_size": 124,
+   "title": ["LOOKING FOR A ROOM?", "WATCH THIS BEFORE", "*YOU PAY A BOND*"],
+   "chip": {"text": "RENTAL SCAMS · SCAMWATCH ADVICE", "color": "muted"},
+   "foot": "Scamwatch (ACCC) · checked 17 Nov 2026"
+  },
+  {
+   "id": "s1",
+   "kind": "point",
+   "num": "1",
+   "cues": ["n03", "n03b", "n03c"],
+   "y": 410,
+   "title": "FAKE, OR\n*NOT THEIRS*",
+   "items": [
+    {"text": "The room *doesn't exist*, or isn't theirs to rent", "at": "n03", "icon": "warn", "icon_color": "orange"},
+    {"text": "Always an *excuse* not to inspect", "at": "n03c", "icon": "warn", "icon_color": "orange"}
+   ],
+   "foot": "Source: Scamwatch, rental scams",
+   "foot_at": "n03"
+  },
+  {
+   "id": "s2",
+   "kind": "point",
+   "num": "2",
+   "cues": ["n04", "n04b", "n04c"],
+   "y": 410,
+   "title": "MONEY\n*UP FRONT*",
+   "items": [
+    {"text": "*Bond or rent* before you've seen it", "at": "n04", "icon": "warn", "icon_color": "orange"},
+    {"text": "Asks for your *passport or licence*", "at": "n04b", "icon": "warn", "icon_color": "orange"},
+    {"text": "*Prepaid card*, money order, several *PayIDs*", "at": "n04c", "icon": "warn", "icon_color": "orange"}
+   ],
+   "foot": "A price far below everything else around is another warning sign.",
+   "foot_at": "n04"
+  },
+  {
+   "id": "s3",
+   "kind": "point",
+   "num": "3",
+   "cues": ["n05", "n05b", "n06"],
+   "y": 410,
+   "title": "INSPECT\n*IN PERSON*",
+   "items": [
+    {"text": "Never pay for a place you *can't inspect*", "at": "n05", "icon": "check"},
+    {"text": "Agent *licensed* in your state", "at": "n05b", "icon": "check"},
+    {"text": "Already paid? Call your *bank* now", "at": "n06", "icon": "check"}
+   ],
+   "foot": "Then report it at scamwatch.gov.au",
+   "foot_at": "n06"
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "cues": ["n07"],
+   "y": 330,
+   "glyph": "bookmark",
+   "title": ["SAVE THIS", "*BEFORE YOU*", "*SEND MONEY*"],
+   "foot": "General information. Scamwatch: scamwatch.gov.au"
+  }
+ ]
+}

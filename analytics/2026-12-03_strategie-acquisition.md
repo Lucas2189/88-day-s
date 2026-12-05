@@ -32,8 +32,11 @@ Eazy88 est gratuit : le « retour » qu'on cherche, ce ne sont pas des ventes, c
 | Lun. 7 | **Preuves du travail spécifié** (conseils) | Enregistrements, recherche, lien naturel avec l'app | `exports/2026-12-04_ProofOfWork/` |
 | Mar. 8 | **« One more row »** (ferme, 88 jours) | Commentaires (test) | `exports/2026-12-04_OneMoreRowPOV/` |
 | Mer. 9 | Pas de vidéo ; bilan de la semaine | Mesure | — |
-| Jeu. 10 | **Démo de l'app** si l'enregistrement d'écran arrive samedi ; sinon une POV station-service | Visites App Store | à produire |
-| Ven. 11 | POV station-service de l'outback (van) ou une nouvelle POV ferme | Portée | à produire |
+| Jeu. 10 | **Dernière station-service** (van) ; ou la **démo de l'app** si l'enregistrement d'écran arrive samedi | Portée (ou visites App Store) | `exports/2026-12-05_LastServoPOV/` |
+| Ven. 11 | **La chasse aux fiches de paie** (88 jours) | Commentaires (2e test), lien naturel avec l'app | `exports/2026-12-05_PayslipHuntPOV/` |
+| Sam. 12 | **Arnaques à la chambre** (conseils) | Enregistrements, test d'accroche « Watch this before… » | `exports/2026-12-05_RoomScamsReel/` |
+
+Récapitulatif à copier-coller (fichiers et légendes dans l'ordre) : `exports/2026-12-06_Semaine/Eazy88_Publications_6-12dec.txt`.
 
 ---
 
