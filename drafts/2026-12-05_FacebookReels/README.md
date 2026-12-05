@@ -7,3 +7,16 @@ Limite du connecteur : Windsor.ai (`facebook_organic`, action `create_reel`) pub
 - Les vidéos classiques programmées le 29 nov. et le 5 déc. pour les mêmes soirs ont été supprimées (pas de doublon).
 - Accord : Lucas, 5 déc. 2026 (« Fais-le par toi-même »), pour ces 7 Reels. Toute nouvelle publication demande un nouvel accord (règle n° 10).
 - Si une publication échoue : ne pas réessayer en boucle, prévenir Lucas avec l'erreur exacte.
+
+## Rappels programmés (tâches « send_later », 18 h 30 Adélaïde = 08:00 UTC)
+| Soir | Reel | Tâche |
+|---|---|---|
+| Sam. 5 déc. | Plage | trig_01Us5kRTazHTJUi6FTg54TH4 |
+| Dim. 6 déc. | Raccourci GPS | trig_019szcNfqW39S9Nh3iQC6t9Z |
+| Lun. 7 déc. | Preuves du travail spécifié | trig_019dbsjTffN8XXBbv5NTgXSJ |
+| Mar. 8 déc. | One more row | trig_012TgfYSjQ8ABMwijiU1jm25 |
+| Jeu. 10 déc. | Dernière station-service (ou démo de l'app si le plan est modifié) | trig_01Fs6cJBypysg4L566Bs2mMZ |
+| Ven. 11 déc. | Chasse aux fiches de paie | trig_01KrbE4YHY6wX9GUoNW2Zo2n |
+| Sam. 12 déc. | Arnaques à la chambre | trig_012Yw4nxEYjn8UDyfGQREZUz |
+
+Toujours programmé sur la Page (non touché) : le post texte 4A « première semaine », dim. 6 déc. à 12 h.
