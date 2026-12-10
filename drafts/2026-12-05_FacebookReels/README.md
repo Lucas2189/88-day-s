@@ -21,7 +21,7 @@ Limite du connecteur : Windsor.ai (`facebook_organic`, action `create_reel`) pub
 | Lun. 7 déc. | Preuves du travail spécifié | trig_019dbsjTffN8XXBbv5NTgXSJ |
 | Mar. 8 déc. | One more row | trig_012TgfYSjQ8ABMwijiU1jm25 |
 | Mer. 9 déc. | Dernière station-service : Facebook et Instagram publiés à 17 h 25 à la demande de Lucas ; YouTube à 18 h 35 | trig_01FFU9kuWoVedmbfYbXezDSZ (YouTube seul) |
-| Jeu. 10 déc. | Chasse aux fiches de paie (ou démo de l'app si le plan est modifié) | trig_01Fs6cJBypysg4L566Bs2mMZ |
+| Jeu. 10 déc. | Chasse aux fiches de paie : Facebook et Instagram publiés à 16 h 47 à la demande de Lucas ; YouTube à 18 h 35 | trig_01Fs6cJBypysg4L566Bs2mMZ (YouTube seul) |
 | Ven. 11 déc. | Arnaques à la chambre | trig_01KrbE4YHY6wX9GUoNW2Zo2n |
 | Sam. 12 déc. | Libre (aucune vidéo prête) | trig_012Yw4nxEYjn8UDyfGQREZUz, désactivée |
 
