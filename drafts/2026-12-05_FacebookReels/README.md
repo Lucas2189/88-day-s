@@ -22,7 +22,7 @@ Limite du connecteur : Windsor.ai (`facebook_organic`, action `create_reel`) pub
 | Mar. 8 déc. | One more row | trig_012TgfYSjQ8ABMwijiU1jm25 |
 | Mer. 9 déc. | Dernière station-service : Facebook et Instagram publiés à 17 h 25 à la demande de Lucas ; YouTube à 18 h 35 | trig_01FFU9kuWoVedmbfYbXezDSZ (YouTube seul) |
 | Jeu. 10 déc. | Chasse aux fiches de paie : Facebook et Instagram publiés à 16 h 47 à la demande de Lucas ; YouTube à 18 h 35 | trig_01Fs6cJBypysg4L566Bs2mMZ (YouTube seul) |
-| Ven. 11 déc. | Arnaques à la chambre | trig_01KrbE4YHY6wX9GUoNW2Zo2n |
+| Ven. 11 déc. | Arnaques à la chambre : Facebook et Instagram publiés à 16 h 47 à la demande de Lucas ; YouTube à 18 h 35 | trig_01KrbE4YHY6wX9GUoNW2Zo2n (YouTube seul) |
 | Sam. 12 déc. | Libre (aucune vidéo prête) | trig_012Yw4nxEYjn8UDyfGQREZUz, désactivée |
 
 Décalage du 9 déc. : Lucas a demandé à 17 h 20 de publier tout de suite (« Fait les post maintenant attend pas 18h »), puis a choisi « la vidéo de jeudi » ; les deux vidéos suivantes avancent d'un jour.
