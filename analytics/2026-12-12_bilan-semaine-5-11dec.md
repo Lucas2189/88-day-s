@@ -8,16 +8,16 @@ Rappel des formats : POV humour = 8,4 s sans voix off ; conseils (« Proof of wo
 | Date | Vidéo | Portée | J'aime | Remarque |
 |---|---|---|---|---|
 | 25 nov. | Actu visa | 663 | 1 | |
-| fin nov. (repère) | 4 backpackers dans le van | 655 | 2 | |
-| fin nov. (repère) | Parking (van) | 612 | 6 | 1 partage |
-| fin nov. (repère) | Mécano (van) | 633 | 4 | |
-| fin nov. (repère) | Kangourous | 598 | 8 | |
-| fin nov. (repère) | Dortoir | 617 | 3 | |
-| fin nov. (repère) | Chaleur à la ferme | 616 | 3 | |
+| mi/fin nov. (repère) | 4 backpackers dans le van | 655 | 2 | |
+| mi/fin nov. (repère) | Parking (van) | 612 | 6 | 1 partage |
+| mi/fin nov. (repère) | Mécano (van) | 633 | 4 | |
+| mi/fin nov. (repère) | Kangourous | 598 | 8 | |
+| mi/fin nov. (repère) | Dortoir | 617 | 3 | |
+| mi/fin nov. (repère) | Chaleur à la ferme | 616 | 3 | |
 | 4 déc. | Argot du patron | 588 | 12 | 2 enregistrements, 5,1 s regardées en moyenne |
 | 6 déc. | Raccourci GPS (van) | **819** | 5 | meilleure portée |
 | 8 déc. | « Just one more row » | 544 | 2 | 0 commentaire (CTA commentaire) |
-| 11 déc. | Arnaques à la chambre | non transmise | fin nov. (repère) | 3,4 s regardées en moyenne sur 31 s |
+| 11 déc. | Arnaques à la chambre | non transmise | — | 3,4 s regardées en moyenne sur 31 s |
 
 **Introuvables dans les données TikTok : plage (5 déc.), preuve de travail (7 déc.), station-service (9 déc.), fiche de paie (10 déc.).** Soit elles n'ont pas été postées, soit Windsor ne les a pas encore remontées : à confirmer avec Lucas.
 
