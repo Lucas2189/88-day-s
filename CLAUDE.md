@@ -50,6 +50,7 @@ YouTube : chaîne « Eazy88 » reliée à Windsor.ai (`youtube`) le 5 déc. 2026
 - Trois hooks écrits ; le second sert d'ouverture alternative B (seuls les ~4 premières secondes et le titre changent).
 - Zone sûre TikTok : éléments essentiels dans x 80–940, y 220–1380. Sous-titres incrustés (max. 2 lignes de ~42 caractères).
 - Son : voix + éventuel fond musical original ; normalisation à −16 LUFS, TP −1,5.
+- **Test validé par Lucas (12 déc.)** : un conseil en POV court (8–12 s, texte à l'écran) à comparer aux reels conseils de 30–40 s, qui perdent le public après 2–3 s (`analytics/2026-12-12_bilan-semaine-5-11dec.md`). La règle des 30–40 s reste valable pour les autres reels conseils jusqu'au résultat du test.
 
 **Format POV (humour, sans voix off).** Demandé par Lucas le 16 nov. 2026, sur le modèle d'une vidéo d'un autre compte.
 - Une situation de backpacker reconnaissable, 8 à 15 s, texte à l'écran en anglais dès la première image, objectif partages, un seul CTA.

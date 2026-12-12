@@ -13,7 +13,7 @@ Limite du connecteur : Windsor.ai (`facebook_organic`, action `create_reel`) pub
 - Accord : Lucas, 5 déc. 2026 (« Fais-le par toi-même »), pour ces 7 Reels. Toute nouvelle publication demande un nouvel accord (règle n° 10).
 - Si une publication échoue : ne pas réessayer en boucle (un seul nouvel essai au plus, par exemple après une erreur 429 de GitHub comme le 8 déc.), prévenir Lucas avec l'erreur exacte.
 
-## Rappels programmés (tâches « send_later », 18 h 30 Adélaïde = 08:00 UTC)
+## Rappels programmés (tâches « send_later », 18 h 30 Adélaïde = 08:00 UTC ; à partir du 13 déc. : 18 h 35 = 08:05 UTC, les trois plateformes d'un coup)
 | Soir | Reel | Tâche |
 |---|---|---|
 | Sam. 5 déc. | Plage | trig_01Us5kRTazHTJUi6FTg54TH4 |
@@ -23,7 +23,14 @@ Limite du connecteur : Windsor.ai (`facebook_organic`, action `create_reel`) pub
 | Mer. 9 déc. | Dernière station-service : Facebook et Instagram publiés à 17 h 25 à la demande de Lucas ; YouTube à 18 h 35 | trig_01FFU9kuWoVedmbfYbXezDSZ (YouTube seul) |
 | Jeu. 10 déc. | Chasse aux fiches de paie : Facebook et Instagram publiés à 16 h 47 à la demande de Lucas ; YouTube à 18 h 35 | trig_01Fs6cJBypysg4L566Bs2mMZ (YouTube seul) |
 | Ven. 11 déc. | Arnaques à la chambre : Facebook et Instagram publiés à 16 h 47 à la demande de Lucas ; YouTube à 18 h 35 | trig_01KrbE4YHY6wX9GUoNW2Zo2n (YouTube seul) |
-| Sam. 12 déc. | Nouvelle vidéo « bring a plate » (argot, épisode 2), validée par Lucas : Facebook et Instagram à 16 h 57 ; YouTube à 18 h 35 | trig_012Yw4nxEYjn8UDyfGQREZUz (réactivée, YouTube seul) |
+| Sam. 12 déc. | Nouvelle vidéo « bring a plate » (argot, épisode 2), validée par Lucas : Facebook et Instagram à 16 h 57 ; YouTube à 20 h 25 (rappel arrivé en retard après un redémarrage de la session) | trig_012Yw4nxEYjn8UDyfGQREZUz (réactivée, YouTube seul) |
+| Dim. 13 déc. | « 3 songs » (van), validée le 12 déc. (« Oui, les 7 ») · Facebook, Instagram et YouTube à 18 h 35 | trig_018v8KtFghzbRYumJAth5ZaH |
+| Lun. 14 déc. | « Rained off » (ferme) · 18 h 35 | trig_01CgymGmVA6Vh3XCM2tCFJGr |
+| Mar. 15 déc. | « Road train » (van) · 18 h 35 | trig_011isPCzQUwfygT3u9MU8XnV |
+| Mer. 16 déc. | « Flat out » (argot 3) · 18 h 35 | trig_01DUxgP74UAVcfyvYSw2LGFM |
+| Jeu. 17 déc. | « Huntsman » (van) · 18 h 35 | trig_01DQ8ByUDFacSFfKX3qf4qPT |
+| Ven. 18 déc. | « Advent melt » (van, Noël) · 18 h 35 | trig_01NND8i3ZSkapXbm45XkZDKu |
+| Sam. 19 déc. | « Chrissie lunch » (argot 4, Noël) · 18 h 35 | trig_01LkpoodzAvpP3XyuaJi1tWX |
 
 Décalage du 9 déc. : Lucas a demandé à 17 h 20 de publier tout de suite (« Fait les post maintenant attend pas 18h »), puis a choisi « la vidéo de jeudi » ; les deux vidéos suivantes avancent d'un jour.
 

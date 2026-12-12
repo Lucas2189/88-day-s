@@ -1,7 +1,7 @@
-# Semaine du 13 au 19 déc. 2026 : plan et vidéos (en attente de validation de Lucas)
+# Semaine du 13 au 19 déc. 2026 : plan et vidéos (validés par Lucas le 12 déc.)
 
 Préparé le 12 déc. 2026 d'après le bilan `analytics/2026-12-12_bilan-semaine-5-11dec.md`.
-**Rien n'est programmé ni publié** tant que Lucas n'a pas validé (règle 10).
+**Validation de Lucas, 12 déc. vers 21 h 20 : « Oui, les 7 ».** Facebook, Instagram et YouTube publiés par Claude chaque soir à 18 h 35 (tâches listées dans `drafts/2026-12-05_FacebookReels/README.md`) ; TikTok posté par Lucas (rappel dans son agenda à 18 h 30).
 
 ## Choix de la semaine (d'après le bilan)
 - Que des **POV humour de 8 à 9 s**, objectif **partages**, un seul CTA de partage (« Send this to… »). Pas de CTA « commentez » (0 commentaire sur les deux essais).
@@ -44,7 +44,7 @@ Planche (1re image et chute de chaque vidéo) : `planche_semaine_13-19dec.png`.
 ## Affirmations
 Aucune statistique, aucun chiffre réel, aucune affirmation visa ou produit en dehors de la signature déjà vérifiée (app gratuite, suivi des 88 jours). Les heures (4:30, 4:52) et le compteur de lectures sont des éléments de fiction. Pas d'affirmation sur les araignées (on n'écrit pas « harmless »). Le glossaire d'argot des légendes donne des sens courants ; « Fair dinkum » et « You right, mate? » sont traduits par leur usage le plus fréquent.
 
-## À valider par Lucas
-1. Les 7 vidéos (ou une partie) pour Facebook et Instagram à 18 h 30, et YouTube à 18 h 35 (1 Short par jour à cause de la limite de Windsor).
-2. Une fois la validation donnée, Claude crée les rappels automatiques et les événements d'agenda (TikTok à poster par Lucas, label « AI-generated content »).
-3. Proposition (non appliquée) : tester les conseils en **POV court de 8 à 12 s** plutôt qu'en 31 s, puisque la règle des 30–40 s de CLAUDE.md donne aujourd'hui 2 à 3 s de visionnage moyen.
+## Décisions de Lucas (12 déc.)
+1. Les 7 vidéos : validées (« Oui, les 7 »).
+2. Format conseils : **tester un conseil en POV court de 8 à 12 s** la semaine prochaine, à comparer aux conseils de 31 s (« Tester en POV court »).
+3. TikTok : Lucas ne sait plus si la plage (5 déc.), la preuve de travail (7 déc.), la station-service (9 déc.) et la fiche de paie (10 déc.) ont été postées ; à revérifier dans Windsor au prochain bilan.

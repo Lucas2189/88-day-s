@@ -19,7 +19,7 @@ Rappel des formats : POV humour = 8,4 s sans voix off ; conseils (« Proof of wo
 | 8 déc. | « Just one more row » | 544 | 2 | 0 commentaire (CTA commentaire) |
 | 11 déc. | Arnaques à la chambre | non transmise | — | 3,4 s regardées en moyenne sur 31 s |
 
-**Introuvables dans les données TikTok : plage (5 déc.), preuve de travail (7 déc.), station-service (9 déc.), fiche de paie (10 déc.).** Soit elles n'ont pas été postées, soit Windsor ne les a pas encore remontées : à confirmer avec Lucas.
+**Introuvables dans les données TikTok : plage (5 déc.), preuve de travail (7 déc.), station-service (9 déc.), fiche de paie (10 déc.).** Soit elles n'ont pas été postées, soit Windsor ne les a pas encore remontées. Lucas ne s'en souvient plus (12 déc.) : à revérifier dans Windsor au prochain bilan.
 
 ## Instagram (publié par Claude)
 | Date | Vidéo | Vues | Portée | Remarque |
@@ -65,5 +65,5 @@ Les POV plus anciens tournaient autour de 120 à 190 vues.
 ## Pistes pour la semaine du 13 au 19 déc. (à valider par Lucas)
 - Plus de POV « culture » et glossaire d'argot (partie 3, expressions de la ferme, de la route, du pub), en alternance avec le van (plage et GPS marchent sur YouTube et TikTok).
 - CTA de partage uniquement (« send this to the mate who… »).
-- Format conseils : la règle 30–40 s vient de CLAUDE.md. Proposition à Lucas : tester un conseil en format POV court (8–12 s, texte à l'écran) au lieu de 31 s, sur un besoin durable (ex. ne rien payer avant d'avoir vu la chambre). Pas de changement sans son accord.
+- Format conseils : **Lucas a validé le 12 déc. un test** de conseil en POV court (8–12 s, texte à l'écran) au lieu de 31 s, sur un besoin durable (ex. ne rien payer avant d'avoir vu la chambre). Pas de conseil dans la semaine du 13 au 19 (déjà validée) ; test la semaine suivante.
 - Démo de l'app : toujours bloquée tant que l'enregistrement d'écran réel n'est pas fourni.
