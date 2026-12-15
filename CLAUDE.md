@@ -21,6 +21,7 @@ Ce fichier contient les instructions **permanentes**. Elles s'appliquent à chaq
 8. **Ne jamais inventer** de statistiques, témoignages, commentaires, écrans d'application ou affirmations d'éligibilité au visa.
 9. **Livrables finaux dans `exports/`**, avec des noms de fichiers clairs (convention dans `exports/README.md`).
 10. **Rien sans l'accord explicite de Lucas :** publier, programmer, envoyer des messages, acheter un abonnement ou des crédits, dépenser des crédits de génération (Canva, invideo, etc.), lancer une campagne payante.
+    **Autorisation permanente (Lucas, 15 déc. 2026) :** « tu as toutes les autorisations (gratuites) pour poster, pas besoin de demander ». Claude publie et programme sans redemander nos contenus prêts (Facebook, Instagram, YouTube via l'offre gratuite de Windsor), en respectant toutes les autres règles de ce fichier. **Toujours interdit sans accord :** tout ce qui est payant (abonnement ou offre Windsor supérieure, crédits, pub) — Lucas, 13 déc. : « ne fait rien de payant ».
 
 ## Règles marketing (résumé des instructions fournies)
 
