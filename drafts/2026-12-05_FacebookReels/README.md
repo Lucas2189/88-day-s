@@ -31,6 +31,12 @@ Limite du connecteur : Windsor.ai (`facebook_organic`, action `create_reel`) pub
 | Jeu. 17 déc. | « Huntsman » (van) · 18 h 35 | trig_01DQ8ByUDFacSFfKX3qf4qPT |
 | Ven. 18 déc. | « Advent melt » (van, Noël) · 18 h 35 | trig_01NND8i3ZSkapXbm45XkZDKu |
 | Sam. 19 déc. | « Chrissie lunch » (argot 4, Noël) · 18 h 35 | trig_01LkpoodzAvpP3XyuaJi1tWX |
+| Mar. 22 déc. | « Room scam » (test du conseil en POV court, objectif enregistrements) · autorisation permanente du 15 déc. · 18 h 35 | trig_01NZmmSBKBwHeo8jnjdrZxWC |
+| Mer. 23 déc. | « Fairy lights » (van, Noël) · 18 h 35 | trig_01S2J6GLbvtrQakaXySug2f2 |
+| Jeu. 24 déc. | « Secret Santa » (auberge, Noël) · 18 h 35 | trig_01RW2hxQBEpvLs1BevhfqD4d |
+| Ven. 25 déc. | « Call home » (van à la plage, jour de Noël) · 18 h 35 | trig_01BhK8n8iYiSqvyvMKaJTGAQ |
+| Sam. 26 déc. | « Boxing Day Test » (culture 5) · 18 h 35 | trig_01S1friaQPYgVLBLqTq3HrCR |
+| Dim. 27 déc. | « What day » (van) · 18 h 35 | trig_01Bicsrbmcu3j18kpMzxqYqe |
 
 Décalage du 9 déc. : Lucas a demandé à 17 h 20 de publier tout de suite (« Fait les post maintenant attend pas 18h »), puis a choisi « la vidéo de jeudi » ; les deux vidéos suivantes avancent d'un jour.
 
