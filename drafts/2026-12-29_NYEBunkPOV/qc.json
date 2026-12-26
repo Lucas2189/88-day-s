@@ -1,0 +1,54 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 8.6
+ },
+ "audio": {
+  "lufs": -16.0,
+  "true_peak_dbfs": -4.4,
+  "share_below_150hz": 0.001,
+  "first_half_s_dbfs": -27.1,
+  "last_half_s_dbfs": -26.6,
+  "duration_s": 8.62
+ },
+ "loudness_fix_db": 0.0,
+ "title_px": 104,
+ "punch_px": 108,
+ "title_bottom": 660,
+ "punch_bottom": 554,
+ "cta_bottom": 772,
+ "timeline": {
+  "prices": [
+   [
+    0.0,
+    "DEC 29",
+    32
+   ],
+   [
+    0.35,
+    "DEC 30",
+    58
+   ],
+   [
+    1.3,
+    "DEC 31 \u00b7 NYE",
+    189
+   ]
+  ],
+  "stickers": [
+   2.2,
+   2.8,
+   3.4
+  ],
+  "reveal": [
+   4.0,
+   4.45
+  ],
+  "punch": 4.35,
+  "towel": 5.0,
+  "cta": 5.9,
+  "signature": 6.5,
+  "end": 8.6
+ }
+}
