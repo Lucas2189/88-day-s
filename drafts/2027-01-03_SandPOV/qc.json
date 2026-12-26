@@ -1,0 +1,39 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 8.6
+ },
+ "audio": {
+  "lufs": -15.5,
+  "true_peak_dbfs": -4.6,
+  "share_below_150hz": 0.0,
+  "first_half_s_dbfs": -21.4,
+  "last_half_s_dbfs": -24.5,
+  "duration_s": 8.62
+ },
+ "loudness_fix_db": 0.0,
+ "title_px": 104,
+ "punch_px": 94,
+ "title_bottom": 660,
+ "punch_bottom": 524,
+ "cta_bottom": 742,
+ "timeline": {
+  "splash": 0.35,
+  "days": [
+   1.2,
+   2.0,
+   2.8,
+   3.4
+  ],
+  "reveal": [
+   4.0,
+   4.45
+  ],
+  "punch": 4.35,
+  "door": 5.0,
+  "cta": 5.9,
+  "signature": 6.5,
+  "end": 8.6
+ }
+}
