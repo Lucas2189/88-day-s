@@ -67,6 +67,6 @@ function frame(t) {
     mood = 'smug'; look = [.3, -1];
   }
   s += watchers(t, mood, look);
-  s += R(110, 1376, 800, 40, 20, C.ink) + T(510, 1404, 'Other visa requirements apply. Check Home Affairs. As of December 2026.', { size: 23, f: 'j', wt: 700, anchor: 'middle', ls: 0 });
+  s += R(110, 1376, 800, 40, 20, C.ink) + T(510, 1404, 'Other visa requirements apply. Check Home Affairs. As of Dec 2026.', { size: 23, f: 'j', wt: 700, anchor: 'middle', ls: 0 });
   return s + endCard(t, T_CTA, cta, '', 1000) + caps;
 }
