@@ -10,3 +10,10 @@ Outil créé le 27 déc. 2026 pour les scripts de janvier 2027 (`exports/2026-12
 
 - `kit.js` : couleurs et polices de la marque, titres, sous-titres, carte de fin (icône officielle, « Search EAZY88 »), personnages récurrents (Kevin l'araignée, le backpacker, le patron).
 - Les basses sont limitées automatiquement (moins de 10 % sous 150 Hz) pour rester audibles sur un téléphone.
+
+## Décors et personnages ajoutés (semaine du 11 janvier)
+
+- `van(x, y, s, {dist, win, roof, …})` : le van orange, roues au sol en (x, y) ; `win` = dessins des trois fenêtres, `roof` = objet posé sur le toit.
+- `outback(t, x, gy, {…})` : ciel, collines, route et terre rouge qui défilent avec la distance `x`.
+- `pal(x, y, s, {style, hair, mood, …})` : les colocataires du dortoir (`bob`, `curly`, `bun`, `beard`, `short`).
+- Ne pas lancer deux rendus dans le même dossier de travail : le premier terminé efface les images de l'autre.

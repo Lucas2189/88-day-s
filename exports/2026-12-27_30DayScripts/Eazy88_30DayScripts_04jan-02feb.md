@@ -1,6 +1,6 @@
 # 30 jours de scripts Eazy88 — du lundi 4 janvier au mardi 2 février 2027
 
-Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts** ; les vidéos 1 à 7 sont terminées (`exports/2027-01-04_…` à `exports/2027-01-10_…`), les autres restent à produire.
+Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts** ; les vidéos 1 à 14 sont terminées (`exports/2027-01-04_…` à `exports/2027-01-17_…`), les autres restent à produire.
 
 ## Comment ils sont construits
 - **Hook :** le texte exact affiché dès la première image.
@@ -141,7 +141,7 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 - 2 s — “HE SPAT THE DUMMY.” A: he lost his temper · B: he lost his lunch → **A**
 - 6 s — “YOU LOOK LIKE A STUNNED MULLET.” A: nice tan · B: totally dazed → **B**
 - 10 s — “I'M FLAT OUT LIKE A LIZARD DRINKING.” A: very busy · B: very lazy → **A**
-- 14 s — “THE FARM'S BEYOND THE BLACK STUMP.” A: behind the shed · B: in the middle of nowhere → **B**
+- 14 s — “IT'S BEYOND THE BLACK STUMP.” A: behind the shed · B: middle of nowhere → **B**
 
 **CTA (18 s):** “You don't need to understand the boss to track your days. Search EAZY88 on the App Store. It's free.”
 **Caption:** 4/4 = you're basically Australian. What's the weirdest one you've heard at work? 👇 Eazy88: track your work days, free on the App Store. #aussieslang #farmwork #workingholidayaustralia
@@ -151,10 +151,11 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **BODY**
 - 0,3 s — Le van orange roule vers un panneau « Welcome to South Australia ». Le sac de fruits brille en rouge.
 - 2,5 s — SOUTH AUSTRALIA FIGHTS FRUIT FLY. RESTRICTED FRUIT AND VEG = A FINE OF UP TO $423.
-- 5,5 s — TWO OPTIONS: EAT IT, OR BIN IT AT THE BORDER.
-- 8 s — Tout le van mange à toute vitesse. CRUNCH. CRUNCH. CRUNCH.
+- 5,9 s — TWO OPTIONS: EAT IT OR BIN IT.
+- 8 s — NOT WASTING IT. Tout le van mange à toute vitesse. CRUNCH. CRUNCH. CRUNCH.
+- 10 s — BAG: EMPTY. FINE: $0.
 
-**CTA (10 s):** “Changing states for your next farm job? Your work days come with you. Search EAZY88 on the App Store. It's free.”
+**CTA (11 s):** “Changing states for your next farm job? Your work days come with you. Search EAZY88 on the App Store. It's free.”
 **Caption:** Yellow quarantine bins sit at entry points into SA and the Riverland. Check the PIRSA fruit fly page before you drive: the list and the zones change. Send this to your road trip crew 🍊🚐 Eazy88: track your work days, free on the App Store. #roadtripaustralia #vanlifeaustralia #southaustralia
 
 ### 10 · Mercredi 13 janvier — Kevin, épisode 2 (12 s, van, texte)
@@ -171,7 +172,7 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 ### 11 · Jeudi 14 janvier — Simulation de paie (35 s, voix + compteur)
 **HOOK:** $32.18 AN HOUR. WHAT ACTUALLY LANDS IN YOUR BANK?
 **VOICE-OVER**
-> One full week on a farm: thirty-eight hours. Adult casual rate, thirty-two eighteen an hour. That's twelve hundred and twenty-two dollars. Fifteen percent tax: minus a hundred and eighty-three. In your bank: about a thousand and thirty-nine. And on top of that, your employer pays twelve percent super: a hundred and forty-six. If yours looks different, ask which rate they used.
+> $32.18 an hour. What actually lands in your bank? One full week on a farm, 38 hours: about $1,223. 15% tax: minus $183. In your bank: about $1,039. And on top of that, your employer pays 12% super: about $147. If yours looks different, ask which rate they used. Add your payslip to Eazy88. It reads the dates, hours and pay, and you check them before saving. Search Eazy88 on the App Store. It's free.
 
 **À l'écran :** $1,222.84 gross → −$183.43 tax → **$1,039.41 net** · + $146.74 super
 **CTA (25 s):** “Add your payslip to Eazy88. It reads the dates, hours and pay, and you check them before saving. Search EAZY88 on the App Store. It's free.”
@@ -186,7 +187,7 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 - 4,4 s — DAVID → DAVO
 - 5,6 s — JONATHAN → JONO
 - 7 s — YOU → “FRENCHIE”. FOREVER.
-- 8,5 s — THE RULE: CUT IT SHORT, THEN ADD -O, -Y OR -ZZA.
+- 9,2 s — THE RULE: CUT IT SHORT, THEN ADD -O, -Y OR -ZZA. (“Mate” still works for everyone.)
 
 **CTA (10 s):** “They'll forget your real name. Don't forget your work days. Search EAZY88 on the App Store. It's free.”
 **Caption:** What did Australia rename you? 👇 Eazy88: track your work days, free on the App Store. #aussieslang #backpackersaustralia #workingholidayaustralia
@@ -207,11 +208,11 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 ### 14 · Dimanche 17 janvier — Premier tirage (33 s, voix)
 **HOOK:** TOMORROW: THE FIRST DRAW FOR 2ND AND 3RD-YEAR VISAS.
 **VOICE-OVER**
-> Tomorrow is the first draw for second and third-year working holiday visas. It's random. To be in it, you register in ImmiAccount: twenty-five dollars, non-refundable. Register twice in the same category and both are invalid. An invitation is not a visa: you still do the work, and you still apply. Already done your days? Until the 28th of February, you can apply directly, without the draw.
+> Tomorrow is the first draw for second and third-year working holiday visas. It's random. To enter, you register in ImmiAccount: $25, non-refundable. Register twice in the same category, and both are invalid. An invitation is not a visa: you still do the work, and you still apply. Already done your days? Until the 28th of February, you can apply directly, without the draw. The draw is luck. Your work days aren't. Track them with Eazy88. It's free on the App Store.
 
 **À l'écran en permanence :** 417 & 462 · UK passport holders exempt · check Home Affairs
 **CTA (26 s):** “The draw is luck. Your work days aren't. Track them. Search EAZY88 on the App Store. It's free.”
-**Caption:** Next draw: 15 February. You can register before finishing your specified work. Registering or being invited doesn't extend your current visa. Details: Home Affairs, WHM latest news. Send this to a mate on their first or second year. Eazy88: track your work days, free on the App Store. #workingholidayvisa #whvaustralia #workingholidayaustralia
+**Caption:** Next draw after this one: 15 February. You can register before finishing your specified work. Registering or being invited doesn't extend your current visa. Details: Home Affairs, WHM latest news. Send this to a mate on their first or second year. Eazy88: track your work days, free on the App Store. #workingholidayvisa #whvaustralia #workingholidayaustralia
 **À faire :** relire la page Home Affairs la veille.
 
 ---

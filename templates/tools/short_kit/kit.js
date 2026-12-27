@@ -176,3 +176,36 @@ function youWalk(x, y, s, o = {}) {
   const h = arm ?? [44 + 50 * a, -190]; b += G(at(0, -up), limb([[6, -290], [30 + 20 * a, -236], h], C.green, 34, 9) + E(h[0], h[1], 24, 23, C.cream, 8) + head(12, -392, .94, { mood, look, blink, t }));
   return G(at(x, y, s), b);
 }
+// The orange van (recurring, same design as templates/tools/van_kit.py), facing right, wheels on (x, y).
+// o: dist (px travelled, turns the wheels), win [rear, middle, front] art drawn inside each window (origin = window centre), surf, roof, dark
+function van(x, y, s, o = {}) {
+  const { dist = 0, win = ['', '', ''], surf = true, roof = '', rot = 0, lights = 0, id = 'v' } = o, WX = [[-254, 186], [-38, 186], [178, 182]];
+  let b = '';
+  if (surf) b += R(-197, -346, 20, 40, 4, C.ink) + R(158, -346, 20, 40, 4, C.ink) + R(-331, -386, 633, 44, 22, C.cream, 9) + R(-216, -369, 404, 10, 5, C.green);
+  b += roof + R(-408, -318, 816, 262, 72, C.orange, 11) + `<clipPath id="${id}b"><rect x="-402" y="-312" width="804" height="250" rx="66"/></clipPath><g clip-path="url(#${id}b)">` + R(-410, -160, 820, 22, 0, C.cream) + R(-410, -84, 820, 30, 0, C.primary) + '</g>';
+  WX.forEach(([wx, ww], i) => { b += R(wx, -284, ww, 108, 26, C.bg, 9) + `<clipPath id="${id}${i}"><rect x="${wx + 4}" y="-280" width="${ww - 8}" height="100" rx="22"/></clipPath><g clip-path="url(#${id}${i})">${G(at(wx + ww / 2, -230), win[i])}${L([[wx + 26, -196], [wx + 70, -268]], 'rgba(255,255,255,.13)', 16)}</g>` + R(wx, -284, ww, 108, 26, 'none', 9); });
+  b += L([[-60, -132], [-60, -66]], C.primary, 7) + R(-104, -126, 34, 11, 5, C.ink) + E(378, -112, 20, 22, lights ? '#FFF6D8' : C.sun, 8) + R(-420, -104, 22, 40, 8, C.primary, 7);
+  for (const cx of [-221, 221]) b += P(`M${cx - 88} -58 A88 88 0 0 1 ${cx + 88} -58Z`, C.ink) + G(at(cx, -72, 1, dist / 72 * 180 / PI), E(0, 0, 72, 72, C.ink) + E(0, 0, 28, 28, C.cream) + [0, 1, 2, 3].map(i => E(17 * cos(i * PI / 2), 17 * sin(i * PI / 2), 4, 4, C.ink)).join('') + R(-5, -66, 10, 18, 4, '#6B6155') + R(-5, 48, 10, 18, 4, '#6B6155'));
+  return G(at(x, y, s, rot), b);
+}
+// Outback road. x = distance travelled, gy = top of the road
+function outback(t, x, gy, o = {}) {
+  const { sx = 800, sy = 820, id = 'ob' } = o, m = (v, p) => ((v % p) + p) % p; let s = `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.sunset}"/><stop offset=".62" stop-color="${C.sun}"/></linearGradient></defs>` + R(0, 0, W, gy + 20, 0, `url(#${id})`);
+  s += E(sx, sy, 130, 130, C.cream) + rays(sx, sy, 1500, 14, C.cream, t * .06, .14);
+  for (const [k, h, y, c] of [[.08, 90, gy - 150, '#D98B57'], [.2, 60, gy - 80, '#C96A3B']]) { let d = `M-10 ${gy + 10}`; for (let i = 0; i <= 24; i++) { const X = i * 46 - 10, w = (X + x * k) / 170; d += ` L${X} ${(y - h * (.5 + .5 * sin(w) * cos(w * .37 + 1))).toFixed(1)}`; } s += P(d + ` L1100 ${gy + 10}Z`, c); }
+  s += R(0, gy - 46, W, 60, 0, '#B9582C'); const r = rnd(4);
+  for (let i = 0; i < 9; i++) { const X = m(i * 190 + 60 * r() - x * .5, 1500) - 200, k = .7 + .5 * r(); s += G(at(X, gy - 6, k), E(-40, -22, 46, 34, C.greenD, 8) + E(34, -20, 42, 32, C.greenD, 8) + E(0, -44, 50, 42, C.green, 8)); }
+  s += R(0, gy, W, 230, 0, '#4A443C') + R(0, gy, W, 11, 0, C.ink) + R(0, gy + 222, W, 11, 0, C.ink); for (let i = 0; i < 6; i++) s += R(m(i * 250 - x, 1500) - 220, gy + 108, 130, 15, 6, C.sun);
+  s += R(0, gy + 232, W, H - gy, 0, '#C96A3B'); for (let i = 0; i < 26; i++) { const row = i % 5, X = m(i * 331 + (i * i * 97) % 700 - x * (1.1 + .12 * row), 1640) - 280, Y = gy + 290 + row * 84 + (i * 53) % 40; s += i % 3 ? L([[X, Y], [X + 60 + 12 * row, Y]], '#A8532A', 9 + row) : G(at(X, Y, .7 + .16 * row), P('M-44 0 Q-40 -44 -18 -8 Q-10 -66 4 -10 Q20 -56 26 -6 Q42 -30 46 0Z', C.yellow, 8)); }
+  return s;
+}
+// Dorm mates: the same head as "you" with hair instead of the cap. style: bob | curly | bun | beard | short
+function pal(x, y, s, o = {}) {
+  const { hair = '#5E3A26', style = 'short', rot = 0 } = o; let back = '', f = '';
+  if (style === 'bob') { back = P('M-92 70 Q-120 -110 0 -112 Q120 -110 92 70 Q70 84 56 60 L-56 60 Q-70 84 -92 70Z', hair, 9); f = P('M-80 -14 Q-86 -96 0 -98 Q86 -96 80 -14 Q40 -26 24 -62 Q-20 -22 -80 -14Z', hair, 9); }
+  if (style === 'curly') f = [[-72, -30, 30], [-56, -70, 34], [-16, -92, 36], [30, -88, 36], [66, -58, 32], [80, -20, 26]].map(c => E(c[0], c[1], c[2], c[2], hair, 8)).join('') + P('M-66 -34 Q-40 -84 0 -84 Q44 -82 68 -30 Q20 -56 -66 -34Z', hair);
+  if (style === 'bun') { back = E(0, -120, 40, 36, hair, 9); f = P('M-80 -10 Q-88 -98 0 -100 Q88 -98 80 -10 Q60 -58 0 -60 Q-60 -58 -80 -10Z', hair, 9); }
+  if (style === 'short' || style === 'beard') f = P('M-82 -6 Q-96 -94 0 -100 Q96 -94 82 -6 Q64 -46 18 -42 Q-34 -34 -82 -6Z', hair, 9);
+  if (style === 'beard') f += P('M-78 14 Q-80 96 0 100 Q80 96 78 14 Q56 26 30 22 Q0 12 -30 22 Q-56 26 -78 14Z M-22 44 Q0 56 22 44 Q0 36 -22 44Z', hair, 8);
+  return G(at(x, y, s, rot), back + head(0, 0, 1, { ...o, rot: 0, cap: false }) + f);
+}

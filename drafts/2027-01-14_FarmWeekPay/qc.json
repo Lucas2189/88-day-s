@@ -1,0 +1,64 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 34.1
+ },
+ "audio": {
+  "lufs": -16.1,
+  "true_peak_dbfs": -4.3,
+  "share_below_150hz": 0.018,
+  "first_half_s_dbfs": -19.5,
+  "last_half_s_dbfs": -29.1,
+  "duration_s": 34.11
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {},
+ "vo": {
+  "p01": [
+   0.26,
+   3.61,
+   "$32.18 an hour. What actually lands in your bank?"
+  ],
+  "p02": [
+   4.01,
+   8.923,
+   "One full week on a farm, 38 hours: about $1,223."
+  ],
+  "p03": [
+   9.273,
+   12.372,
+   "15% tax: minus $183."
+  ],
+  "p04": [
+   12.722,
+   15.062,
+   "In your bank: about $1,039."
+  ],
+  "p05": [
+   15.412,
+   20.486,
+   "And on top of that, your employer pays 12% super: about $147."
+  ],
+  "p06": [
+   20.886,
+   23.568,
+   "If yours looks different, ask which rate they used."
+  ],
+  "p07": [
+   23.968,
+   28.134,
+   "Add your payslip to Eazy88. It reads the dates, hours and pay,"
+  ],
+  "p08": [
+   28.184,
+   29.715,
+   "and you check them before saving."
+  ],
+  "p09": [
+   29.965,
+   32.606,
+   "Search Eazy88 on the App Store. It's free."
+  ]
+ }
+}

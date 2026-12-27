@@ -1,0 +1,86 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 31.37
+ },
+ "audio": {
+  "lufs": -16.0,
+  "true_peak_dbfs": -4.5,
+  "share_below_150hz": 0.007,
+  "first_half_s_dbfs": -16.1,
+  "last_half_s_dbfs": -37.2,
+  "duration_s": 31.38
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "INVALID": [
+   "13.10",
+   -70,
+   670,
+   697,
+   1167
+  ],
+  "UNTIL 28 FEB": [
+   "22.90",
+   32,
+   1008,
+   932,
+   1295
+  ],
+  "NON-REFUNDABLE": [
+   "9.23",
+   -133,
+   1213,
+   906,
+   1308
+  ]
+ },
+ "vo": {
+  "d01": [
+   0.26,
+   4.373,
+   "Tomorrow is the first draw for second and third-year working holiday visas."
+  ],
+  "d02": [
+   4.623,
+   5.423,
+   "It's random."
+  ],
+  "d03": [
+   5.823,
+   10.349,
+   "To enter, you register in ImmiAccount: $25, non-refundable."
+  ],
+  "d04": [
+   10.749,
+   14.017,
+   "Register twice in the same category, and both are invalid."
+  ],
+  "d05": [
+   14.417,
+   18.413,
+   "An invitation is not a visa: you still do the work, and you still apply."
+  ],
+  "d06": [
+   18.863,
+   21.858,
+   "Already done your days? Until the 28th of February,"
+  ],
+  "d07": [
+   21.908,
+   23.973,
+   "you can apply directly, without the draw."
+  ],
+  "d08": [
+   24.423,
+   26.532,
+   "The draw is luck. Your work days aren't."
+  ],
+  "d09": [
+   26.732,
+   29.853,
+   "Track them with Eazy88. It's free on the App Store."
+  ]
+ }
+}

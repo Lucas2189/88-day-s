@@ -1,0 +1,26 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 13.4
+ },
+ "audio": {
+  "lufs": -15.9,
+  "true_peak_dbfs": -4.6,
+  "share_below_150hz": 0.072,
+  "first_half_s_dbfs": -21.4,
+  "last_half_s_dbfs": -28.4,
+  "duration_s": 13.42
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "PULL OVER.": [
+   "6.10",
+   80,
+   1037,
+   225,
+   577
+  ]
+ },
+ "vo": {}
+}
