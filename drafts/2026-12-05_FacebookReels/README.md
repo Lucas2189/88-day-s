@@ -37,6 +37,13 @@ Limite du connecteur : Windsor.ai (`facebook_organic`, action `create_reel`) pub
 | Ven. 25 déc. | « Call home » (van à la plage, jour de Noël) · 18 h 35 | trig_01BhK8n8iYiSqvyvMKaJTGAQ |
 | Sam. 26 déc. | « Boxing Day Test » (culture 5) · 18 h 35 | trig_01S1friaQPYgVLBLqTq3HrCR |
 | Dim. 27 déc. | « What day » (van) · 18 h 35 | trig_01Bicsrbmcu3j18kpMzxqYqe |
+| Lun. 28 déc. | « Shade chase » (van, plage) · Facebook à la main tant que le compte Windsor est inactif · 18 h 35 | trig_018sV7hqaBHQnFekSeCB1SCw |
+| Mar. 29 déc. | « NYE bunk » (auberge, Nouvel An) · 18 h 35 | trig_01VbShrtqqH3g5w548qhigxT |
+| Mer. 30 déc. | « NYE plan » (discussion de groupe) · 18 h 35 | trig_01W8uTWYPfL4X3YLqZcG6tX8 |
+| Jeu. 31 déc. | « Midnight » (van, nuit du Nouvel An) · 18 h 35 | trig_01L9zxTJKsF2YNMEbJmhpPXW |
+| Ven. 1er janv. | « Resolutions » (carnet, objectif commentaires) · 18 h 35 | trig_01AcV93gowviKVAxxwzkM4As |
+| Sam. 2 janv. | « Cactus » (argot 6) · 18 h 35 | trig_01FENTDkoKYLB7WcJgdMD2QS |
+| Dim. 3 janv. | « Sand » (van, plage) · 18 h 35 | trig_01Bdn3z2iGTLxkr3Hxe7izXw |
 
 Décalage du 9 déc. : Lucas a demandé à 17 h 20 de publier tout de suite (« Fait les post maintenant attend pas 18h »), puis a choisi « la vidéo de jeudi » ; les deux vidéos suivantes avancent d'un jour.
 
