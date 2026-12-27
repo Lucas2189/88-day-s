@@ -97,7 +97,7 @@ for e in json.load(open('drafts/2026-12-05_FacebookReels/reels_plan.json')):
     if k in TT_MISSING: no.append(NF)
     m = re.search(r'watch\?v=([\w-]{11})', str(e.get('status_youtube')))
     rows.append(['À venir' if due else 'Publiée', d, e['youtube_title'].replace(' #Shorts', ''), br, th, *media(fo), tt, st('status_instagram'), st('status_youtube'),
-                 P if ok('status_facebook') else A, ' ; '.join(no), m.group(1) if m else ''])
+                 P if ok('status_facebook') or str(e.get('status_facebook')).startswith('posted') else A, ' ; '.join(no), m.group(1) if m else ''])
 for fo, ti, br, th, no in STOCK:
     rows.append(['En réserve', None, ti, br, th, *media(fo), N, N, N, N, no, ''])
 
