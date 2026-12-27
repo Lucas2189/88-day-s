@@ -1,0 +1,77 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 31.37
+ },
+ "audio": {
+  "lufs": -16.2,
+  "true_peak_dbfs": -4.4,
+  "share_below_150hz": 0.01,
+  "first_half_s_dbfs": -17.9,
+  "last_half_s_dbfs": -30.6,
+  "duration_s": 31.38
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "THE MANGO FARM?": [
+   "22.97",
+   71,
+   672,
+   735,
+   910
+  ]
+ },
+ "vo": {
+  "s01": [
+   0.26,
+   3.046,
+   "Leaving Australia? You might be leaving money behind."
+  ],
+  "s02": [
+   3.496,
+   6.264,
+   "While you worked, your employers had to pay super for you:"
+  ],
+  "s03": [
+   6.384,
+   8.52,
+   "twelve percent, on top of your wages."
+  ],
+  "s04": [
+   8.97,
+   11.301,
+   "On a working holiday visa, you can claim it"
+  ],
+  "s4b": [
+   11.361,
+   13.754,
+   "once you've left and your visa has expired."
+  ],
+  "s05": [
+   14.254,
+   16.687,
+   "The catch: it's taxed at 65%."
+  ],
+  "s06": [
+   17.037,
+   21.25,
+   "So $1,000 of super is about $350 in your pocket."
+  ],
+  "s07": [
+   21.75,
+   24.269,
+   "Still your money. So remember who you worked for."
+  ],
+  "s08": [
+   24.769,
+   27.019,
+   "Your payslips show it. Keep them together."
+  ],
+  "s09": [
+   27.219,
+   29.86,
+   "Search Eazy88 on the App Store. It's free."
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 # 30 jours de scripts Eazy88 — du lundi 4 janvier au mardi 2 février 2027
 
-Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts** ; les vidéos 1 à 21 sont terminées (`exports/2027-01-04_…` à `exports/2027-01-24_…`), les autres restent à produire.
+Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts** ; les 30 vidéos sont terminées (`exports/2027-01-04_…` à `exports/2027-02-02_…`).
 
 ## Comment ils sont construits
 - **Hook :** le texte exact affiché dès la première image.
@@ -301,18 +301,18 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 
 # Semaine 4
 
-### 22 · Lundi 25 janvier — La guerre des mots (17 s, carte)
+### 22 · Lundi 25 janvier — La guerre des mots (18 s, carte)
 **HOOK:** SAY THIS IN THE WRONG STATE AND YOU'LL START A FIGHT.
 **BODY** (carte de l'Australie qui se colorie)
-- 2 s — Dessin d'un maillot. NSW: “COSSIE” · QLD: “TOGS” · VIC, SA, WA: “BATHERS”
+- 2 s — Dessin d'un maillot. NSW: “COSSIE” OR “SWIMMERS” · QLD: “TOGS” · VIC, SA, WA: “BATHERS”
 - 7 s — Dessin d'une rondelle de pomme de terre frite. NSW, QLD: “SCALLOP” · VIC: “POTATO CAKE” · SA: “FRITTER”
-- 12 s — ORDER WISELY.
+- 11,6 s — ORDER WISELY. MEANWHILE, IN MELBOURNE… (on commande une “scallop”, on reçoit un coquillage)
 
 **CTA (13,5 s):** “New state, new words, same app for your work days. Search EAZY88 on the App Store. It's free.”
 **Caption:** Australians, settle this: scallop, potato cake or fritter? 👇 (General patterns: people mix them everywhere.) Eazy88: track your work days, free on the App Store. #aussieslang #australia #backpackersaustralia
 **Pourquoi :** les Australiens commentent pour défendre leur État, les backpackers apprennent le mot.
 
-### 23 · Mardi 26 janvier — Où nager ? (18 s, texte)
+### 23 · Mardi 26 janvier — Où nager ? (19 s, texte)
 **HOOK:** WHERE WOULD YOU SWIM? A, B OR C?
 **BODY** (plage vue du ciel)
 - 1 s — A: white waves · B: calm, dark gap · C: between the flags
@@ -325,19 +325,19 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **Caption:** Fewer breaking waves and darker water can mean a rip, not a safe spot. Swim at patrolled beaches, between the flags. Did you pick B? 🏖️ Eazy88: track your work days, free on the App Store. #beachsafety #australia #backpackersaustralia
 **Note :** c'est un jour férié sensible en Australie ; la vidéo ne parle volontairement que de sécurité à la plage.
 
-### 24 · Mercredi 27 janvier — « $2 » (29 s, van, voix + compteur)
+### 24 · Mercredi 27 janvier — « $2 » (24 s, van, voix)
 **HOOK:** THIS $2 CHECK CAN SAVE YOUR $5,000 VAN.
 **VOICE-OVER**
-> You found the perfect van. Five thousand dollars. Before you pay, spend two. A PPSR search on the official website shows if money could still be owing on it. If it is, the lender could take the van back, even though you paid the seller. Search it when you find it, and again on the day you pay.
+> This two-dollar check can save your five-thousand-dollar van. Before you pay, do a PPSR search on the official website. It shows if money could still be owing on it. If it is, the lender could take the van back, even though you paid the seller. Search it when you find it, and again on the day you pay.
 
-**À l'écran :** deux compteurs côte à côte, « −$2 » et « −$5,000 »
-**CTA (22 s):** “Van sorted. Now the job. Track your work days with Eazy88. Search EAZY88 on the App Store. It's free.”
+**À l'écran :** le van a un prêt accroché au pare-chocs, puis part sur une dépanneuse ; deux cartes « when you find the van » et « again on the day you pay »
+**CTA (22 s):** “Van sorted. Now track your work days. Search EAZY88 on the App Store. It's free.”
 **Caption:** Use ppsr.gov.au and search with the VIN, not the number plate. It can also flag stolen or written-off vehicles, but that data isn't always up to date. It won't show the kilometres, past owners or unpaid fines, so still get it inspected. Send this to a mate who's van shopping 🚐 Eazy88: track your work days, free on the App Store. #vanlifeaustralia #backpackersaustralia #workingholidayaustralia
 
 ### 25 · Jeudi 28 janvier — Les 4 SMS (7 s, boucle + légende)
 **HOOK:** SEND YOUR FARM BOSS THESE 4 TEXTS BEFORE DAY 1
-**BODY:** un téléphone, des bulles envoyées une à une, retour au début. *Copy them from the caption 👇*
-**CTA (à l'écran dès 2 s):** “Then get EAZY88. Free on the App Store.”
+**BODY:** un téléphone, des bulles envoyées une à une (HOURLY OR PIECE RATE? · BUSINESS NAME + ABN? · HOURS PER WEEK? · TIME, PLACE, GEAR?), réponse « No worries, mate. », retour au début. *Copy them from the caption 👇*
+**CTA (à l'écran dès 2 s):** “Then search EAZY88 on the App Store.”
 **Caption (le corps utile):**
 > Copy, paste, send:
 > 1. “Hi! Is the pay hourly or piece rate, and could you send me the rate in writing?”
@@ -348,41 +348,41 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 > Then keep the answers, your payslips and your work days organised. Eazy88 handles the last two: search it on the App Store, it's free.
 > Save this for your next job. #farmwork #workingholidayaustralia #backpackersaustralia
 
-### 26 · Vendredi 29 janvier — « How ya going? » (13 s, texte)
+### 26 · Vendredi 29 janvier — « How ya going? » (14 s, texte)
 **HOOK:** “HOW YA GOING?” IS NOT A QUESTION.
 **BODY**
 - 0,3 s — Un collègue passe : “How ya going?”
 - 1,5 s — YOU: “Well, I slept badly, my back hurts, and my ex texted…”
-- 4 s — Travelling. Il est déjà à 200 mètres. Tu parles à une clôture.
-- 5,5 s — Un mouton te regarde, compatissant.
+- 4 s — HE LEFT AT “WELL.” Tu parles à une clôture.
+- 5,5 s — THE SHEEP IS WORRIED ABOUT YOU.
 - 7 s — CORRECT ANSWER: “GOOD THANKS, YOU?” KEEP WALKING.
 
 **CTA (9 s):** “Save the full story for later. Track your work days now. Search EAZY88 on the App Store. It's free.”
 **Caption:** 2 seconds. Smile. Keep moving. Send this to the mate who tells the whole story 🐑 Eazy88: track your work days, free on the App Store. #aussieslang #australia #backpackersaustralia
 
-### 27 · Samedi 30 janvier — Kevin, épisode 4 (13 s, texte)
+### 27 · Samedi 30 janvier — Kevin, épisode 4 (15 s, texte)
 **HOOK:** KEVIN'S HOSTEL RULES
 **BODY** (Kevin pointe un panneau, une patte par règle)
 - 1,5 s — 1. LABEL YOUR FOOD. *(il mange les pâtes de quelqu'un)*
 - 3,3 s — 2. ONE ALARM. NOT NINE.
 - 5,1 s — 3. HEADPHONES. ALWAYS.
-- 6,9 s — 4. WRITE DOWN YOUR WORK DAYS **THE SAME DAY**.
-- 8,2 s — “YOU'LL FORGET. I'VE SEEN IT.”
+- 7 s — 4. LOG YOUR DAYS **THE SAME DAY**.
+- 9 s — “YOU'LL FORGET. I'VE SEEN IT.”
 
 **CTA (9,5 s):** “Kevin has 8 legs and no phone. You have one. Search EAZY88 on the App Store. It's free.”
 **Caption:** What's rule number 5? 👇 🕷️ Eazy88: track your work days, free on the App Store. #backpackerlife #backpackersaustralia #workingholidayaustralia
 
-### 28 · Dimanche 31 janvier — L'argent oublié (35 s, voix)
+### 28 · Dimanche 31 janvier — L'argent oublié (31 s, voix)
 **HOOK:** LEAVING AUSTRALIA? DON'T LEAVE THIS MONEY BEHIND.
 **VOICE-OVER**
 > Leaving Australia? You might be leaving money behind. While you worked, your employers had to pay super for you: twelve percent on top of your wages. On a working holiday visa, you can claim it once you've left and your visa has expired. The catch: it's taxed at sixty-five percent. So a thousand dollars of super is about three hundred and fifty in your pocket. Still your money. So remember who you worked for.
 
-**CTA (28 s):** “Your payslips show it. Keep them all in Eazy88. Search EAZY88 on the App Store. It's free.”
+**CTA (28 s):** “Your payslips show it. Keep them together. Search EAZY88 on the App Store. It's free.”
 **Caption:** It's called a DASP (Departing Australia Superannuation Payment). Claim it through the ATO website. General info, not tax advice. Send this to someone who's about to fly home ✈️ Eazy88: track your work days, free on the App Store. #superannuation #workingholidayaustralia #backpackersaustralia
 
-### 29 · Lundi 1er février — Quiz de la ferme (22 s, texte)
+### 29 · Lundi 1er février — Quiz de la ferme (23 s, texte)
 **HOOK:** FARM SLANG TEST: 5 WORDS BEFORE YOUR FIRST SHIFT
-**BODY** (2 s pour deviner, 1 s de réponse)
+**BODY** (deux images A ou B, 1,8 s pour deviner, puis la réponse)
 - 2 s — BILLY → *a pot to boil water on the fire. Not a person.*
 - 5 s — DAMPER → *campfire bread*
 - 8 s — SWAG → *your outdoor bed. Not your style.*
@@ -393,7 +393,7 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **CTA (18 s):** “5/5? You're hired. Now track your work days. Search EAZY88 on the App Store. It's free.”
 **Caption:** Which one got you? I thought Billy was the new guy 😅 Eazy88: track your work days, free on the App Store. #farmwork #aussieslang #workingholidayaustralia
 
-### 30 · Mardi 2 février — Le classement (17 s, texte)
+### 30 · Mardi 2 février — Le classement (16 s, texte)
 **HOOK:** 5 WAYS BACKPACKERS COUNT THEIR WORK DAYS, RANKED
 **BODY** (tableau de notes, chaque carte est plaquée dans sa case)
 - 1,5 s — “THE BOSS WILL REMEMBER” → **F**

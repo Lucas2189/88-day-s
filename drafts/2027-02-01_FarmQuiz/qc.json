@@ -1,0 +1,40 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 22.9
+ },
+ "audio": {
+  "lufs": -15.8,
+  "true_peak_dbfs": -5.0,
+  "share_below_150hz": 0.071,
+  "first_half_s_dbfs": -22.6,
+  "last_half_s_dbfs": -22.7,
+  "duration_s": 22.91
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "A": [
+   "2.10",
+   49,
+   112,
+   562,
+   718
+  ],
+  "ROUNDING UP THE ANIMALS.": [
+   "13.10",
+   26,
+   994,
+   1150,
+   1309
+  ],
+  "THE NEW GUY": [
+   "2.13",
+   74,
+   498,
+   1000,
+   1139
+  ]
+ },
+ "vo": {}
+}

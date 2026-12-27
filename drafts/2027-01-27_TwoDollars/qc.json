@@ -1,0 +1,67 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 24.2
+ },
+ "audio": {
+  "lufs": -16.1,
+  "true_peak_dbfs": -4.5,
+  "share_below_150hz": 0.025,
+  "first_half_s_dbfs": -18.1,
+  "last_half_s_dbfs": -29.0,
+  "duration_s": 24.21
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "Source: ppsr.gov.au. Still get the van inspected. General info only.": [
+   "7.30",
+   117,
+   903,
+   1381,
+   1412
+  ]
+ },
+ "vo": {
+  "v01": [
+   0.26,
+   3.403,
+   "This two-dollar check can save your five-thousand-dollar van."
+  ],
+  "v02": [
+   3.803,
+   7.051,
+   "Before you pay, do a PPSR search on the official website."
+  ],
+  "v03": [
+   7.401,
+   9.496,
+   "It shows if money could still be owing on it."
+  ],
+  "v04": [
+   9.896,
+   12.205,
+   "If it is, the lender could take the van back,"
+  ],
+  "v4b": [
+   12.325,
+   13.795,
+   "even though you paid the seller."
+  ],
+  "v05": [
+   14.295,
+   17.101,
+   "Search it when you find it, and again on the day you pay."
+  ],
+  "v06": [
+   17.651,
+   19.875,
+   "Van sorted. Now track your work days."
+  ],
+  "v07": [
+   20.075,
+   22.716,
+   "Search Eazy88 on the App Store. It's free."
+  ]
+ }
+}

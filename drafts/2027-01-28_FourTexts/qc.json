@@ -1,0 +1,47 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 7.0
+ },
+ "audio": {
+  "lufs": -16.3,
+  "true_peak_dbfs": -5.4,
+  "share_below_150hz": 0.071,
+  "first_half_s_dbfs": -23.8,
+  "last_half_s_dbfs": -18.8,
+  "duration_s": 7.02
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "HOURLY OR PIECE RATE?": [
+   "6.50",
+   389,
+   886,
+   71,
+   154
+  ],
+  "BUSINESS NAME + ABN?": [
+   "6.50",
+   392,
+   886,
+   191,
+   274
+  ],
+  "HOURS PER WEEK?": [
+   "6.60",
+   501,
+   886,
+   36,
+   119
+  ],
+  "TIME, PLACE, GEAR?": [
+   "6.60",
+   466,
+   886,
+   156,
+   239
+  ]
+ },
+ "vo": {}
+}
