@@ -227,13 +227,19 @@ class Encoder:
         assert self.p.wait() == 0, "ffmpeg failed"
 
 
+def video_len(path):
+    """Exact length of the silent video. Used instead of -shortest, which could drop the last few frames."""
+    return subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration",
+                           "-of", "csv=p=0", path], capture_output=True, text=True, check=True).stdout.strip()
+
+
 def finish(out_dir, base, silent_mp4, music, tmp):
     """Normalise the music to -16 LUFS and mux it with the silent video (AAC stereo)."""
     write_wav(os.path.join(tmp, "music_raw.wav"), music)
     loudnorm(os.path.join(tmp, "music_raw.wav"), os.path.join(tmp, "music.wav"))
     mp4 = os.path.join(out_dir, f"{base}_A.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent_mp4, "-i", os.path.join(tmp, "music.wav"),
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-shortest",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-t", video_len(silent_mp4),
                     "-movflags", "+faststart", mp4], check=True)
     return mp4
 
@@ -250,7 +256,7 @@ def match_loudness(mp4, tmp, target=-16.0, tol=0.5):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(tmp, "music.wav"),
                     "-af", f"volume={target - lufs:.2f}dB", adj], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(tmp, "video.mp4"), "-i", adj,
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-shortest",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", "-t", video_len(os.path.join(tmp, "video.mp4")),
                     "-movflags", "+faststart", mp4], check=True)
     return round(target - lufs, 2)
 
