@@ -1,0 +1,40 @@
+1
+00:00:00,260 --> 00:00:03,378
+Your van dies. No signal. Do you walk, or do you stay?
+
+2
+00:00:03,728 --> 00:00:04,284
+Three.
+
+3
+00:00:04,524 --> 00:00:05,012
+Two.
+
+4
+00:00:05,252 --> 00:00:05,755
+One.
+
+5
+00:00:06,175 --> 00:00:06,722
+Stay.
+
+6
+00:00:07,222 --> 00:00:10,859
+The van gives you shade, and it's much easier to spot than a person.
+
+7
+00:00:11,309 --> 00:00:14,095
+Before you leave, tell someone your route, and carry water:
+
+8
+00:00:14,195 --> 00:00:17,324
+six litres per person per day, ten in extreme heat.
+
+9
+00:00:17,824 --> 00:00:20,385
+Check the water. Check the route. Track the days.
+
+10
+00:00:20,585 --> 00:00:23,227
+Search Eazy88 on the App Store. It's free.
+

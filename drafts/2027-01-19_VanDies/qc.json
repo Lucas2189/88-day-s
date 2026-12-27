@@ -1,0 +1,77 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 24.73
+ },
+ "audio": {
+  "lufs": -16.2,
+  "true_peak_dbfs": -4.4,
+  "share_below_150hz": 0.012,
+  "first_half_s_dbfs": -17.6,
+  "last_half_s_dbfs": -35.0,
+  "duration_s": 24.75
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "Source: SA Police remote travel advice. In an emergency, call 000.": [
+   "6.20",
+   116,
+   904,
+   1381,
+   1412
+  ]
+ },
+ "vo": {
+  "v01": [
+   0.26,
+   3.378,
+   "Your van dies. No signal. Do you walk, or do you stay?"
+  ],
+  "n3": [
+   3.728,
+   4.284,
+   "Three."
+  ],
+  "n2": [
+   4.524,
+   5.012,
+   "Two."
+  ],
+  "n1": [
+   5.252,
+   5.755,
+   "One."
+  ],
+  "v03": [
+   6.175,
+   6.722,
+   "Stay."
+  ],
+  "v04": [
+   7.222,
+   10.859,
+   "The van gives you shade, and it's much easier to spot than a person."
+  ],
+  "v05": [
+   11.309,
+   14.095,
+   "Before you leave, tell someone your route, and carry water:"
+  ],
+  "v06": [
+   14.195,
+   17.324,
+   "six litres per person per day, ten in extreme heat."
+  ],
+  "v07": [
+   17.824,
+   20.385,
+   "Check the water. Check the route. Track the days."
+  ],
+  "v08": [
+   20.585,
+   23.227,
+   "Search Eazy88 on the App Store. It's free."
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 26.03
+ },
+ "audio": {
+  "lufs": -16.1,
+  "true_peak_dbfs": -4.3,
+  "share_below_150hz": 0.011,
+  "first_half_s_dbfs": -16.2,
+  "last_half_s_dbfs": -32.7,
+  "duration_s": 26.05
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "IS THAT LEGAL?": [
+   "2.00",
+   -6,
+   1026,
+   592,
+   931
+  ],
+  "SOMETIMES.": [
+   "3.20",
+   43,
+   977,
+   287,
+   590
+  ],
+  "General info from the Fair Work Ombudsman. Not legal advice.": [
+   "3.20",
+   117,
+   903,
+   1379,
+   1412
+  ],
+  "SOMEONE'S SUPERVISING YOU": [
+   "7.00",
+   195,
+   959,
+   687,
+   791
+  ],
+  "IT'S NO LONGER THAN NEEDED": [
+   "8.93",
+   192,
+   955,
+   822,
+   927
+  ]
+ },
+ "vo": {
+  "t01": [
+   0.26,
+   2.84,
+   "“Come in for a free trial shift.” Is that legal?"
+  ],
+  "t02": [
+   3.19,
+   3.996,
+   "Sometimes."
+  ],
+  "t03": [
+   4.346,
+   6.725,
+   "It can be okay if it only tests your skills,"
+  ],
+  "t04": [
+   6.845,
+   8.673,
+   "someone supervises you directly,"
+  ],
+  "t05": [
+   8.793,
+   11.96,
+   "and it's no longer than needed: an hour, up to one shift."
+  ],
+  "t06": [
+   12.41,
+   14.393,
+   "Anything beyond that has to be paid."
+  ],
+  "t07": [
+   14.843,
+   16.465,
+   "So ask one question first:"
+  ],
+  "t08": [
+   16.615,
+   19.228,
+   "“How long is the trial, and what's paid after that?”"
+  ],
+  "t09": [
+   19.778,
+   21.707,
+   "Got the job? Track it from day one."
+  ],
+  "t10": [
+   21.907,
+   24.548,
+   "Search Eazy88 on the App Store. It's free."
+  ]
+ }
+}

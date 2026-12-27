@@ -1,6 +1,6 @@
 # 30 jours de scripts Eazy88 — du lundi 4 janvier au mardi 2 février 2027
 
-Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts** ; les vidéos 1 à 14 sont terminées (`exports/2027-01-04_…` à `exports/2027-01-17_…`), les autres restent à produire.
+Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts** ; les vidéos 1 à 21 sont terminées (`exports/2027-01-04_…` à `exports/2027-01-24_…`), les autres restent à produire.
 
 ## Comment ils sont construits
 - **Hook :** le texte exact affiché dès la première image.
@@ -231,7 +231,7 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **CTA (18 s):** “True: Eazy88 is free. Track your work days. Search EAZY88 on the App Store.”
 **Caption:** Which one did you believe? Drop bears don't count. 🐨 Eazy88: track your work days, free on the App Store. #australia #workingholidayaustralia #backpackersaustralia
 
-### 16 · Mardi 19 janvier — La panne (26 s, van, voix)
+### 16 · Mardi 19 janvier — La panne (25 s, van, voix)
 **HOOK:** YOUR VAN DIES IN THE OUTBACK. WALK OR STAY?
 **VOICE-OVER**
 > Your van dies. No signal. Do you walk, or do you stay? Three, two, one. Stay. The van gives you shade, and it's much easier to spot than a person. Before you leave, tell someone your route and carry water: six litres per person per day, ten in extreme heat.
@@ -240,14 +240,14 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **Caption:** Mild weather: 6 L per person per day. Extreme heat: 10 L (SA Police). In an emergency call 000. Save this before your next long drive 🚐 Eazy88: track your work days, free on the App Store. #outback #roadtripaustralia #vanlifeaustralia
 **Visuel :** compte à rebours 3-2-1 avec deux boutons WALK / STAY.
 
-### 17 · Mercredi 20 janvier — Kevin, épisode 3 (11 s, texte)
+### 17 · Mercredi 20 janvier — Kevin, épisode 3 (13 s, texte)
 **HOOK:** KEVIN COUNTS HIS DAYS ON THE WALL.
 **BODY**
 - 0,3 s — Kevin trace des bâtons au feutre avec quatre pattes à la fois.
 - 2,2 s — DAY 85. DAY 86. DAY 87…
 - 4 s — Une éponge passe. SQUEAK.
 - 5,3 s — KEVIN IS BACK TO DAY 1.
-- 6,3 s — Gros plan sur ses huit yeux pleins de larmes.
+- 6,7 s — Gros plan sur ses huit yeux pleins de larmes. EIGHT EYES. ZERO BACKUP.
 
 **CTA (7,5 s):** “Don't be Kevin. Track your work days on your phone. Search EAZY88 on the App Store. It's free.”
 **Caption:** How are you counting yours? Wall, notes app, or pure hope? 🕷️ Eazy88: track your work days, free on the App Store. #farmwork #workingholidayaustralia #backpackersaustralia
@@ -265,10 +265,10 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 >
 > What did I miss? #australia #budgettravel #workingholidayaustralia
 
-### 19 · Vendredi 22 janvier — Les 5 niveaux de « mate » (15 s, bulles)
+### 19 · Vendredi 22 janvier — Les 5 niveaux de « mate » (17 s, bulles)
 **HOOK:** THE 5 LEVELS OF “MATE”
 **BODY** (le patron, de plus en plus près ; une jauge monte du vert au rouge)
-- 1,5 s — LEVEL 1: “Mate!” → HE'S HAPPY TO SEE YOU
+- 1,5 s — LEVEL 1: “Mate!” → HAPPY TO SEE YOU
 - 3,5 s — LEVEL 2: “Maaaaate.” → YOU DID WELL
 - 5,5 s — LEVEL 3: “Mate?” → WHERE WERE YOU?
 - 7,5 s — LEVEL 4: “Look, mate…” → BAD NEWS
@@ -277,19 +277,19 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **CTA (12 s):** “Close the gate. Track the day. Search EAZY88 on the App Store. It's free.”
 **Caption:** Farm rule number one: leave every gate exactly as you found it. Which level have you unlocked? 🐄 Eazy88: track your work days, free on the App Store. #aussieslang #farmlife #backpackersaustralia
 
-### 20 · Samedi 23 janvier — Les maths du backpacker (13 s, texte)
+### 20 · Samedi 23 janvier — Les maths du backpacker (17 s, texte)
 **HOOK:** BACKPACKER MATHS.
-**BODY** (tickets de caisse qui tombent)
+**BODY** (un compteur affiche SAVED SO FAR : $4, $10, $13, puis JUST SPENT : $399)
 - 1,2 s — $4 AVOCADO → “ROBBERY.”
 - 3 s — $6 LAUNDRY → “I'LL WASH IT IN THE SINK.”
 - 4,8 s — $3 BUS → “IT'S ONLY A 2-HOUR WALK.”
 - 6,6 s — $399 SKYDIVE → “I'M ONLY HERE ONCE.” *(TAP. APPROVED.)*
-- 8,5 s — TIP: GIVE “ONLY HERE ONCE” ITS OWN WEEKLY BUDGET.
+- 9,9 s — GIVE “ONLY HERE ONCE” ITS OWN WEEKLY BUDGET. (deux bocaux)
 
 **CTA (10,5 s):** “Costs $0: Eazy88. Track your work days. Search EAZY88 on the App Store.”
 **Caption:** Send this to the one who walks 2 hours to save $3 and then books a skydive. (Illustration: prices made up for the joke.) Eazy88: track your work days, free on the App Store. #backpackerlife #budgettravel #backpackersaustralia
 
-### 21 · Dimanche 24 janvier — L'essai gratuit (28 s, voix)
+### 21 · Dimanche 24 janvier — L'essai gratuit (26 s, voix)
 **HOOK:** “COME IN FOR A FREE TRIAL SHIFT.”
 **VOICE-OVER**
 > “Come in for a free trial shift.” Is that legal? Sometimes. It can be okay if it only tests your skills, someone supervises you directly, and it's no longer than needed: an hour, up to one shift. Anything beyond that has to be paid. So ask one question first: “How long is the trial, and what's paid after that?”
