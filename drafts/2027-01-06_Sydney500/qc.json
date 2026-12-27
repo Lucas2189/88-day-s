@@ -1,0 +1,84 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 29.13
+ },
+ "audio": {
+  "lufs": -16.2,
+  "true_peak_dbfs": -4.4,
+  "share_below_150hz": 0.011,
+  "first_half_s_dbfs": -16.5,
+  "last_half_s_dbfs": -31.9,
+  "duration_s": 29.14
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "$0": [
+   "20.60",
+   66,
+   248,
+   984,
+   1230
+  ],
+  "$499.57": [
+   "4.57",
+   74,
+   877,
+   344,
+   723
+  ]
+ },
+ "vo": {
+  "a01": [
+   0.26,
+   2.609,
+   "You land in Sydney with $500."
+  ],
+  "a02": [
+   2.929,
+   5.661,
+   "Airport train to the city: $21.64."
+  ],
+  "a03": [
+   5.981,
+   8.791,
+   "Three nights in a dorm: about $141."
+  ],
+  "a04": [
+   9.091,
+   10.381,
+   "Groceries: $40."
+  ],
+  "a05": [
+   10.781,
+   13.853,
+   "You've been here three hours, and $200 are gone."
+  ],
+  "a06": [
+   14.303,
+   17.366,
+   "Good news: applying for your tax file number costs zero."
+  ],
+  "a07": [
+   17.566,
+   20.128,
+   "Do it early. It can take up to 28 days."
+  ],
+  "a08": [
+   20.478,
+   22.046,
+   "Next stop: your first shift."
+  ],
+  "a09": [
+   22.246,
+   25.56,
+   "Get Eazy88 before it, and track your work days for free."
+  ],
+  "a10": [
+   25.74,
+   27.64,
+   "Search Eazy88 on the App Store."
+  ]
+ }
+}

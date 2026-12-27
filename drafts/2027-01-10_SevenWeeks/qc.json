@@ -1,0 +1,84 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 28.8
+ },
+ "audio": {
+  "lufs": -16.1,
+  "true_peak_dbfs": -4.4,
+  "share_below_150hz": 0.008,
+  "first_half_s_dbfs": -18.4,
+  "last_half_s_dbfs": -34.2,
+  "duration_s": 28.8
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {
+  "DOESN'T AFFECT YOU": [
+   "20.30",
+   -14,
+   1015,
+   731,
+   1071
+  ],
+  "NO INVITATION NEEDED": [
+   "9.63",
+   -280,
+   1260,
+   756,
+   1215
+  ]
+ },
+ "vo": {
+  "b01": [
+   0.26,
+   1.716,
+   "Going for a second-year visa?"
+  ],
+  "b02": [
+   1.836,
+   4.21,
+   "There are seven weeks left on the 88-day rule."
+  ],
+  "b03": [
+   4.61,
+   7.758,
+   "Finish your 88 days and lodge a valid application"
+  ],
+  "b04": [
+   7.808,
+   10.899,
+   "by the 28th of February, and you don't need an invitation."
+  ],
+  "b05": [
+   11.349,
+   14.171,
+   "From the 1st of March, it's 120 days,"
+  ],
+  "b06": [
+   14.291,
+   16.637,
+   "and you need an invitation before you apply."
+  ],
+  "b07": [
+   17.037,
+   18.625,
+   "Days you've already done still count."
+  ],
+  "b08": [
+   19.075,
+   21.851,
+   "UK passport? These changes don't apply to you."
+  ],
+  "b09": [
+   22.301,
+   23.984,
+   "So, how many days have you done?"
+  ],
+  "b10": [
+   24.164,
+   27.286,
+   "Track them with Eazy88. It's free on the App Store."
+  ]
+ }
+}

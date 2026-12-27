@@ -1,6 +1,6 @@
 # 30 jours de scripts Eazy88 — du lundi 4 janvier au mardi 2 février 2027
 
-Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts**, pas des vidéos terminées.
+Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12-27_videos-virales-niche.md`). Les textes publics sont en anglais, les notes de production en français. Ce sont des **scripts** ; les vidéos 1 à 7 sont terminées (`exports/2027-01-04_…` à `exports/2027-01-10_…`), les autres restent à produire.
 
 ## Comment ils sont construits
 - **Hook :** le texte exact affiché dès la première image.
@@ -19,7 +19,7 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 | 3 · mer. 6 | You land in Sydney with $500. | Simulation | Visionnage complet |
 | 4 · jeu. 7 | 5 things nobody tells you before your first farm shift | Boucle + légende | Relectures, enregistrements |
 | 5 · ven. 8 | One of these means NO. | POV contraste | Partages |
-| 6 · sam. 9 | There's no bigger betrayal than a hostel dryer… | Galère précise | Partages |
+| 6 · sam. 9 | No bigger betrayal than the hostel dryer… | Galère précise | Partages |
 | 7 · dim. 10 | 7 weeks left on the 88-day rule. | Info visa | Enregistrements |
 | 8 · lun. 11 | What did your Aussie boss just say? | Quiz | Commentaires |
 | 9 · mar. 12 | This bag of fruit could cost you $423. | Chiffre + van | Partages |
@@ -75,7 +75,7 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **Caption:** Huntsman spiders look terrifying, but the Australian Museum says they're not considered dangerous and usually try to run away. A bite can still have some effects, so don't pick him up: guide him outside with a broom. What would you call yours? 🕷️ Eazy88: track your work days, free on the App Store. #huntsman #workingholidayaustralia #australia
 **Visuel :** Kevin est un personnage original récurrent, avec un sac à dos miniature.
 
-### 3 · Mercredi 6 janvier — « $500 », épisode 1 (31 s, voix + compteur)
+### 3 · Mercredi 6 janvier — « $500 », épisode 1 (29 s, voix + compteur)
 **HOOK:** YOU LAND IN SYDNEY WITH $500.
 **VOICE-OVER**
 > You land in Sydney with five hundred dollars. Airport train to the city: twenty-one sixty-four. Three nights in a dorm: about a hundred and forty-one. Groceries: forty. You've been here three hours, and two hundred dollars are gone. Good news: applying for your tax file number costs zero. Do it early, it can take up to 28 days.
@@ -87,14 +87,16 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 
 ### 4 · Jeudi 7 janvier — Boucle + légende (7 s, texte)
 **HOOK:** 5 THINGS NOBODY TELLS YOU BEFORE YOUR FIRST FARM SHIFT
-**BODY:** un seul plan (lever du soleil, bottes qu'on lace) en boucle parfaite. Petit texte : *Read the caption 👇*
+**BODY:** une caisse de ferme au lever du soleil, en boucle parfaite. Un objet en sort toutes les 1,4 s : DRINK WATER EVERY 15–20 MIN · GET THE RATE IN WRITING · PAY SLIP WITHIN 1 WORKING DAY · CHECK NAME, HOURS, PAY · COUNT EVERY WORK DAY. Petit texte : *All 5 explained in the caption*
 **CTA (à l'écran dès 2 s):** “Search EAZY88 on the App Store. It's free.”
 **Caption (le corps utile):**
 > 1. In the heat, drink about a cup of water (200 ml) every 15–20 minutes.
 > 2. Paid by the piece under the Horticulture Award? You should get the rate in writing before you start, and there's a minimum guaranteed for each day you work.
 > 3. Your pay slip is due within one working day of pay day.
-> 4. Check it shows the employer's name, the pay period, your gross and net pay.
-> 5. Keep your work days and payslips in one place from day one. Eazy88 does that, free on the App Store.
+> 4. Check it: your employer's name, the pay period, your hours if you're paid by the hour, gross and net pay.
+> 5. Count your work days from day one. Don't try to remember them in three months.
+>
+> Eazy88: track your work days, free on the App Store.
 >
 > #farmwork #workingholidayaustralia #backpackersaustralia
 
@@ -103,25 +105,26 @@ Basé sur l'étude des vidéos virales de la niche (`references/research/2026-12
 **BODY** (le patron, chapeau, sans lever les yeux de son café)
 - 2 s — YOU: “Can I finish early today?” BOSS: “Yeah, nah.” → stamp **= NO**
 - 5 s — YOU: “So I'm working Saturday?” BOSS: “Nah, yeah.” → stamp **= YES**
+- 6,8 s — TIP: THE LAST WORD WINS.
 - 8 s — YOU: “Did I do a good job?” BOSS: “Yeah… nah… yeah.” → stamp **= GOOD LUCK**
 
 **CTA (10 s):** “The boss is confusing. Your work days don't have to be. Search EAZY88 on the App Store. It's free.”
 **Caption:** Rule of thumb: the last word wins. Send this to the mate who said yes to a Saturday shift 😅 Eazy88: track your work days, free on the App Store. #aussieslang #backpackersaustralia #workingholidayaustralia
 
 ### 6 · Samedi 9 janvier — Le sèche-linge (11 s, texte)
-**HOOK:** THERE'S NO BIGGER BETRAYAL THAN A HOSTEL DRYER THAT TAKES YOUR $4 AND GIVES YOUR CLOTHES BACK WET.
+**HOOK:** NO BIGGER BETRAYAL THAN THE HOSTEL DRYER THAT ATE $4 AND DID NOTHING.
 **BODY**
 - 0,3 s — La porte s'ouvre, tout goutte. PLOP. PLOP.
 - 2,5 s — ALSO: ONE SOCK IS GONE.
-- 4 s — FIX: SPIN IT TWICE *BEFORE* THE DRYER.
+- 5 s — NEXT TIME: HIGH SPIN FIRST, DRYER SECOND. *(Less water in = less time in the dryer)*
 
 **CTA (6 s):** “The dryer eats socks. Don't let it eat your payslips. Keep them in Eazy88. Search EAZY88 on the App Store. It's free.”
-**Caption:** Second spin first, dryer after. Your $4 will thank you. Tag the one who still owes you a sock 🧦 (Illustration: price made up for the joke.) Eazy88: track your work days, free on the App Store. #backpackerlife #backpackersaustralia #workingholidayaustralia
+**Caption:** High spin first, dryer second. Less water in, less time in the dryer. Tag the one who still owes you a sock 🧦 (Illustration: the $4 is made up for the joke.) Eazy88: track your work days, free on the App Store. #backpackerlife #backpackersaustralia #workingholidayaustralia
 
-### 7 · Dimanche 10 janvier — Règle des 88 jours (31 s, voix)
+### 7 · Dimanche 10 janvier — Règle des 88 jours (29 s, voix)
 **HOOK:** 7 WEEKS LEFT ON THE 88-DAY RULE.
 **VOICE-OVER**
-> Going for a second-year visa? There are seven weeks left on the 88-day rule. Finish your 88 days and lodge a valid application by the 28th of February, and you can apply directly. From the 1st of March, it's 120 days, and you need an invitation before you apply. Days you've already done still count. UK passport? These changes don't apply to you.
+> Going for a second-year visa? There are seven weeks left on the 88-day rule. Finish your 88 days and lodge a valid application by the 28th of February, and you don't need an invitation. From the 1st of March, it's 120 days, and you need an invitation before you apply. Days you've already done still count. UK passport? These changes don't apply to you.
 
 **À l'écran en permanence :** 417 & 462 · other visa requirements apply · check Home Affairs
 **CTA (24 s):** “So, how many days have you done? Track them with Eazy88. Search EAZY88 on the App Store. It's free.”
