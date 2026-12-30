@@ -93,10 +93,11 @@ for e in json.load(open('drafts/2026-12-05_FacebookReels/reels_plan.json')):
     ok = lambda s: str(e.get(s, '')).lower().startswith('published')  # noqa: E731
     due = d > TODAY or (d == TODAY and not ok('status_instagram')); no = [NOTE[k]] if k in NOTE else []
     st = lambda s: P if ok(s) else (G if due else N)  # noqa: E731
+    yt = P if ok('status_youtube') or str(e.get('status_youtube')).startswith('posted') else (A if 'by hand' in str(e.get('status_youtube')) else st('status_youtube'))
     tt = P if k in TT_SEEN or str(e.get('status_tiktok')).startswith('posted') else (A if due else V)
     if k in TT_MISSING: no.append(NF)
     m = re.search(r'watch\?v=([\w-]{11})', str(e.get('status_youtube')))
-    rows.append(['À venir' if due else 'Publiée', d, e['youtube_title'].replace(' #Shorts', ''), br, th, *media(fo), tt, st('status_instagram'), st('status_youtube'),
+    rows.append(['À venir' if due else 'Publiée', d, e['youtube_title'].replace(' #Shorts', ''), br, th, *media(fo), tt, st('status_instagram'), yt,
                  P if ok('status_facebook') or str(e.get('status_facebook')).startswith('posted') else A, ' ; '.join(no), m.group(1) if m else ''])
 for fo, ti, br, th, no in STOCK:
     rows.append(['En réserve', None, ti, br, th, *media(fo), N, N, N, N, no, ''])
@@ -147,13 +148,13 @@ for r, k in enumerate(['Publiée', 'À venir', 'En réserve'], 12):
 rs.cell(15, 1, 'Total').font = F(bold=True); c = rs.cell(15, 2, '=SUM(B12:B14)'); c.font = F(bold=True); c.alignment = Alignment(horizontal='center')
 head(18, ['Ce que veulent dire les statuts', '', '', '', ''])
 LEG = [(P, 'La publication est confirmée. Sur YouTube, la case ouvre le Short quand son lien est connu.'), (G, 'Claude la publiera automatiquement à 18 h 35.'),
-       (A, 'À faire à la main par Lucas. TikTok : avec le label « AI-generated content ». Facebook : la Page est déconnectée de Windsor depuis le 22 décembre ; si elle est reconnectée, Claude publie.'),
+       (A, 'À faire à la main par Lucas. TikTok : avec le label « AI-generated content ». Facebook : la Page est déconnectée de Windsor depuis le 22 décembre ; si elle est reconnectée, Claude publie. YouTube : depuis le 30 décembre, Windsor gratuit ne permet qu\'un envoi par semaine (gardé pour le lundi).'),
        (V, "Pas de confirmation. Lucas a pu poster la vidéo, mais on n'en a pas la preuve : les lectures Windsor sont en pause depuis le 21 décembre."),
        (N, "Aucune publication trouvée sur cette plateforme."), (X, "Pas de publication prévue ou connue sur cette plateforme (la Page Facebook n'existe que depuis le 29 novembre).")]
 for r, (k, t) in enumerate(LEG, 19):
     c = rs.cell(r, 1, k); c.font = F(bold=True, color=COL.get(k, ('', INK))[1]); c.alignment = Alignment(vertical='center')
     if k in COL: c.fill = fill(COL[k][0])
-    rs.merge_cells(start_row=r, start_column=2, end_row=r, end_column=9); c = rs.cell(r, 2, t); c.font = F(); c.alignment = Alignment(wrap_text=True, vertical='center'); rs.row_dimensions[r].height = 42
+    rs.merge_cells(start_row=r, start_column=2, end_row=r, end_column=9); c = rs.cell(r, 2, t); c.font = F(); c.alignment = Alignment(wrap_text=True, vertical='center'); rs.row_dimensions[r].height = 56
 rs.cell(26, 1, "Sources : plan de publication (depuis le 5 déc.) ; relevé réel TikTok, Instagram et YouTube du 12 déc. 2026 ; bilan Facebook du 5 déc. ; suivi analytics/content-tracker.csv.").font = F(size=9, color='6B6155')
 rs.column_dimensions['A'].width = 32
 for c in 'BCDEFGHI': rs.column_dimensions[c].width = 13
