@@ -274,4 +274,8 @@ Ton abonnement Claude existe déjà. Le risque est le quota, pas le prix. Option
 | 3 | Images | Garder les illustrations, ajouter la vraie app et des plans filmés par toi, sans visage. Pas de banque d'images : nos règles actuelles l'excluent et l'effet « générique » est celui que tu veux éviter |
 | 4 | Label « Your brand » sur TikTok | **Oui** |
 
-Dès ton accord sur la décision 1, je commence J1. Je ne change pas la structure avant.
+### Réponses de Lucas (2 janvier)
+1. **Non** : pas de Buffer. L'architecture des sections 6.1 et 7 n'est pas appliquée.
+2. **2 à 3 posts par jour.** Démarrage à 2 par jour le 4 janvier.
+3. Lucas enverra les enregistrements et les plans filmés plus tard.
+4. **Oui** au label « Your brand ».

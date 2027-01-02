@@ -91,7 +91,7 @@ for d, fo, ti, br, th, tt, ig, yt, fb, no, yid in HIST:
 for e in json.load(open('drafts/2026-12-05_FacebookReels/reels_plan.json')):
     d = D.fromisoformat(e['date_adelaide']); fo = e['video'].split('/')[1]; k = fo.split('_', 1)[1]; br, th = INFO[k]
     ok = lambda s: str(e.get(s, '')).lower().startswith('published')  # noqa: E731
-    due = d > TODAY or (d == TODAY and not ok('status_instagram')); no = [NOTE[k]] if k in NOTE else []
+    due = d > TODAY or (d == TODAY and not ok('status_instagram')); no = (['12 h 35 (2e post du jour)'] if e['time_adelaide'] < '15' else []) + ([NOTE[k]] if k in NOTE else [])
     st = lambda s: P if ok(s) else (G if due else N)  # noqa: E731
     yt = P if ok('status_youtube') or str(e.get('status_youtube')).startswith('posted') else (A if 'by hand' in str(e.get('status_youtube')) else st('status_youtube'))
     tt = P if k in TT_SEEN or str(e.get('status_tiktok')).startswith('posted') else (A if due else V)
@@ -110,7 +110,7 @@ JOURS = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.']
 wb = Workbook(); ws = wb.active; ws.title = 'Publications'
 HEAD = ['État', 'Date', 'Jour', 'Titre de la vidéo', 'En bref', 'Thème', 'Durée (s)', 'Son', 'TikTok', 'Instagram', 'YouTube', 'Facebook', 'Vidéo', 'Remarque']
 ws['A1'] = 'Eazy88 · Toutes les publications vidéo'; ws['A1'].font = F(size=16, bold=True, color=ORANGE)
-ws['A2'] = f"Situation au {TODAY.strftime('%d/%m/%Y')}. Publications à venir : 18 h 35, heure d'Adélaïde. Change un statut avec la liste dans la case : la couleur suit."
+ws['A2'] = f"Situation au {TODAY.strftime('%d/%m/%Y')}. Publications à venir : 18 h 35, heure d'Adélaïde, sauf mention « 12 h 35 » en remarque. Change un statut avec la liste dans la case : la couleur suit."
 ws['A2'].font = F(color='6B6155'); H = 4
 for i, h in enumerate(HEAD, 1):
     c = ws.cell(H, i, h); c.font = F(bold=True, color='FFFFFF'); c.fill = fill(INK); c.alignment = Alignment(horizontal='center' if i in (2, 3, 7, 8, 9, 10, 11, 12, 13) else 'left', vertical='center', wrap_text=True)
@@ -147,8 +147,8 @@ for r, k in enumerate(['Publiée', 'À venir', 'En réserve'], 12):
     rs.cell(r, 1, k).font = F(); c = rs.cell(r, 2, f'=COUNTIF(Publications!$A${H + 1}:$A${last},$A{r})'); c.font = F(); c.alignment = Alignment(horizontal='center')
 rs.cell(15, 1, 'Total').font = F(bold=True); c = rs.cell(15, 2, '=SUM(B12:B14)'); c.font = F(bold=True); c.alignment = Alignment(horizontal='center')
 head(18, ['Ce que veulent dire les statuts', '', '', '', ''])
-LEG = [(P, 'La publication est confirmée. Sur YouTube, la case ouvre le Short quand son lien est connu.'), (G, 'Claude la publiera automatiquement à 18 h 35.'),
-       (A, 'À faire à la main par Lucas. TikTok : avec le label « AI-generated content ». Facebook : la Page est déconnectée de Windsor depuis le 22 décembre ; si elle est reconnectée, Claude publie. YouTube : depuis le 30 décembre, Windsor gratuit ne permet qu\'un envoi par semaine (gardé pour le lundi).'),
+LEG = [(P, 'La publication est confirmée. Sur YouTube, la case ouvre le Short quand son lien est connu.'), (G, "Claude la publiera automatiquement à l'heure prévue."),
+       (A, 'À faire à la main par Lucas. TikTok : avec les labels « AI-generated content » et « Your brand ». Facebook : la Page est déconnectée de Windsor depuis le 22 décembre ; si elle est reconnectée, Claude publie. YouTube : depuis le 30 décembre, Windsor gratuit ne permet qu\'un envoi par semaine (gardé pour le lundi).'),
        (V, "Pas de confirmation. Lucas a pu poster la vidéo, mais on n'en a pas la preuve : les lectures Windsor sont en pause depuis le 21 décembre."),
        (N, "Aucune publication trouvée sur cette plateforme."), (X, "Pas de publication prévue ou connue sur cette plateforme (la Page Facebook n'existe que depuis le 29 novembre).")]
 for r, (k, t) in enumerate(LEG, 19):

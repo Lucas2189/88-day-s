@@ -43,6 +43,12 @@ Facebook : Page « Eazy88 » créée par Lucas le 29 nov. 2026 et reliée à Win
 Instagram : compte professionnel @eazy88llc relié à Windsor.ai (`instagram`) le 5 déc. 2026 : statistiques, Reels avec label IA (`is_ai_generated`), commentaires. Depuis le 5 déc., Claude publie les Reels Facebook et Instagram à 18 h 30 avec un rappel automatique, pour les vidéos validées par Lucas (plan : `drafts/2026-12-05_FacebookReels/reels_plan.json`).
 YouTube : chaîne « Eazy88 » reliée à Windsor.ai (`youtube`) le 5 déc. 2026. Depuis le 5 déc., Claude met aussi le Short en ligne en public juste après Facebook et Instagram (en dernier, car le quota YouTube de Windsor est partagé et se remet à zéro à minuit heure du Pacifique ; s'il est épuisé, Claude prévient Lucas, qui poste le Short à la main). Lucas ne poste plus que TikTok. Windsor ne permet pas de publier sur TikTok (liens non validés, posts privés, pas de label IA).
 
+**Décisions de Lucas du 2 janv. 2027 (après l'audit `analytics/2027-01-02_audit-systeme-marketing.md`)**
+- **Pas de Buffer.** On garde Windsor gratuit pour Instagram (et un Short YouTube par semaine, le lundi soir) ; TikTok, le reste de YouTube et Facebook sont postés ou programmés à la main par Lucas.
+- **Volume : 2 à 3 posts par jour.** Démarrage à 2 à partir du 4 janv. : 12 h 35 et 18 h 35. Dans `reels_plan.json`, deux entrées peuvent avoir la même `date_adelaide` : les distinguer par `time_adelaide`. Chaque semaine, préparer un pack à programmer en une fois (modèle : `exports/2027-01-04_PackSemaine/`).
+- **TikTok : activer « Disclose content > Your brand »** sur chaque vidéo, en plus du label « AI-generated content ». Le rappeler à chaque envoi.
+- **Images :** Lucas enverra plus tard un enregistrement d'écran de l'app et des plans filmés sans visage. D'ici là, illustrations originales uniquement et démo toujours bloquée.
+
 **Recherche avant tout choix d'angle.** Priorité aux 30 derniers jours (7 jours pour les tendances rapides). Tableau de 5 angles : angle · source (URL, date, lieu) · signal observable · problème de l'audience · lien avec une fonctionnalité confirmée · statut (*verified emerging trend* / *ongoing audience need* / *creative hypothesis*). Ne pas forcer les 88 jours ni le produit : une vidéo utile sans l'app vaut mieux qu'un pont forcé. Faire tourner les thèmes ; jamais deux vidéos fiches de paie / relevés de travail d'affilée ; démo app au maximum une fois toutes les deux semaines.
 
 **Format reel (30–40 s, 9:16, 1080×1920, 30 fps)**
