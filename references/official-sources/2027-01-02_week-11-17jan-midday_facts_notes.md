@@ -4,10 +4,10 @@
 
 | Vidéo | Affirmation publique | Portée | Source |
 |---|---|---|---|
-| FarmHotline (11 janv.) | Free phone line for farm jobs: Harvest Trail Information Service, 1800 062 332 | service national financé par l'État ; numéros 1800 gratuits depuis un fixe ou un mobile en Australie | https://www.workforceaustralia.gov.au/individuals/coaching/careers/harvest/about/contact |
-| FarmHotline | Monday to Friday, 8am to 8pm | fermé les jours fériés nationaux (donc le 26 janvier) ; une page précise AEST | idem |
-| FarmHotline | Ask who's hiring near you, and how to apply | le service oriente vers un prestataire proche, aide pour les candidatures, connaît des offres non publiées | flyer HTIS (workforceaustralia.gov.au, 2022) |
-| FarmHotline | Crops move with the weather | « adverse or changing weather conditions may change expected harvest dates » | workforceaustralia.gov.au, pages Harvest Trail |
+| FarmJobSearch (11 janv.) | Workforce Australia: the government's free job site | depuis le 1er juil. 2024, le ministère et Fair Work y renvoient pour les jobs horticoles | https://www.dewr.gov.au/harvest-trail ; https://horticulture.fairwork.gov.au/sourcing-labour |
+| FarmJobSearch | In Keywords, type harvest. In Location, type your state, then pick a region. Hit search | aide officielle : champ Keywords ; champ Location = abréviation de l'État puis région dans la liste, plusieurs lieux possibles ; bouton Search | https://www.workforceaustralia.gov.au/individuals/coaching/job-search/search-and-apply-for-jobs |
+| FarmJobSearch | « QLD - Regional (ALL) » à l'image | libellé vu dans la liste des lieux de la page de recherche (extrait) | https://www.workforceaustralia.gov.au/individuals/jobs/search?searchText=harvest |
+| FarmJobSearch | Want another Working Holiday visa? Not every job counts. Check the work and the postcode with Home Affairs first | visas 417 et 462 ; travail « specified » dans une zone admissible, tables de codes postaux | https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work |
 | BucketPay (12 janv.) | Paid per bucket: there is still a minimum for the day, and the higher amount if the buckets are worth more | pieceworkers, Horticulture Award ; garantie calculée jour par jour | horticulture.fairwork.gov.au/pay-and-piece-rates ; notes du 17 nov. 2026 |
 | BucketPay | $32.18 an hour | casual adulte, niveau 1, depuis le 1er juil. 2026 | pay guide MA000028 (copie du 17 nov. 2026) |
 | JobAdFlags (13 janv.) | Paying to get a job: illegal | « It's illegal for an employer to ask you for money to receive a job offer or to ask you for money to keep a job » | horticulture.fairwork.gov.au/working-the-harvest-trail |
@@ -30,3 +30,11 @@
 **Non trouvé :** le calendrier officiel des récoltes de janvier (la page est un outil interactif). La vidéo « what's in season » est donc abandonnée au profit du numéro gratuit, qui donne l'information à jour.
 
 **Visa, pour FirstDraw (17 janv. au soir) :** Home Affairs affiche toujours le premier tirage au lundi 18 janvier 2027, puis le 15 février. À revérifier juste avant de publier.
+
+## Correction du 2 janv. 2027 (signalée par Lucas)
+
+La première version de la vidéo du 11 janvier (« FarmHotline ») recommandait une ligne téléphonique de l'État pour les jobs de récolte. **Ce service a fermé le 30 juin 2024.** Vidéo retirée et remplacée par FarmJobSearch.
+
+- Sources de la fermeture : budget régional 2024-25 (https://www.infrastructure.gov.au/sites/default/files/documents/rmbs-2024-25-delivering-resilient-and-prosperous-future-regional-australia.pdf#page=50), ministère de l'Emploi (https://www.dewr.gov.au/harvest-trail), Fair Work horticulture (https://horticulture.fairwork.gov.au/sourcing-labour).
+- Cause de l'erreur : des pages officielles de Workforce Australia, jamais mises à jour, affichent encore l'ancien numéro. Une seule source avait été utilisée.
+- À faire désormais pour tout service, numéro ou programme public : chercher aussi « ceased / closed / ended » et confirmer avec une deuxième source officielle datée.

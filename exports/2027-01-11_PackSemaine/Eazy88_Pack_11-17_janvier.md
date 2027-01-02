@@ -11,19 +11,22 @@ Pour enregistrer une vidéo : ouvrir le lien, puis « Enregistrer la vidéo sous
 
 ---
 
-## Lundi 11 janvier, 12 h 35 : FarmHotline
+## Lundi 11 janvier, 12 h 35 : FarmJobSearch
 
-[Ouvrir la vidéo](https://raw.githubusercontent.com/Lucas2189/88-day-s/claude/eazy88-marketing-setup-iy0rc9/exports/2027-01-11_FarmHotline/Eazy88_TikTok_FarmHotline_A.mp4)
+[Ouvrir la vidéo](https://raw.githubusercontent.com/Lucas2189/88-day-s/claude/eazy88-marketing-setup-iy0rc9/exports/2027-01-11_FarmJobSearch/Eazy88_TikTok_FarmJobSearch_A.mp4)
 
 **TikTok**
 ```text
-📞 1800 062 332 = Harvest Trail Information Service. Free from landlines and mobiles in Australia.
+Looking for farm work in Australia? Here's where to start 🍊
 
-Monday to Friday, 8am to 8pm (AEST). Closed on national public holidays, so not on 26 January.
+1. Go to workforceaustralia.gov.au, the government's free job site.
+2. Keywords: type “harvest”.
+3. Location: type your state (QLD, SA, VIC…), then pick a region from the list. You can add more than one.
+4. Hit Search and read the ads.
 
-Ask who's hiring near you, when the crop starts and how to apply.
+On a 417 or 462 visa and want another one? Not every job counts. Check the type of work and the postcode on immi.homeaffairs.gov.au before you say yes.
 
-Save this for your next farm job 🍒
+Save this for your next farm job.
 
 Eazy88: track your work days, free on the App Store.
 
@@ -31,17 +34,20 @@ Eazy88: track your work days, free on the App Store.
 ```
 **YouTube : titre**
 ```text
-The Free Phone Line for Farm Jobs in Australia #Shorts
+Looking for Farm Work in Australia? Start Here #Shorts
 ```
 **YouTube : description**
 ```text
-📞 1800 062 332 = Harvest Trail Information Service. Free from landlines and mobiles in Australia.
+Looking for farm work in Australia? Here's where to start 🍊
 
-Monday to Friday, 8am to 8pm (AEST). Closed on national public holidays, so not on 26 January.
+1. Go to Workforce Australia, the government's free job site: https://www.workforceaustralia.gov.au/individuals/jobs/search?searchText=harvest
+2. Keywords: type “harvest”.
+3. Location: type your state (QLD, SA, VIC…), then pick a region from the list. You can add more than one.
+4. Hit Search and read the ads.
 
-Ask who's hiring near you, when the crop starts and how to apply.
+On a 417 or 462 visa and want another one? Not every job counts. Check the type of work and the postcode on immi.homeaffairs.gov.au before you say yes.
 
-Save this for your next farm job 🍒
+Save this for your next farm job.
 
 Eazy88: track your work days, free on the App Store: https://apps.apple.com/au/app/eazy88/id6759782986
 
@@ -49,13 +55,16 @@ Eazy88: track your work days, free on the App Store: https://apps.apple.com/au/a
 ```
 **Facebook**
 ```text
-📞 1800 062 332 = Harvest Trail Information Service. Free from landlines and mobiles in Australia.
+Looking for farm work in Australia? Here's where to start 🍊
 
-Monday to Friday, 8am to 8pm (AEST). Closed on national public holidays, so not on 26 January.
+1. Go to Workforce Australia, the government's free job site: https://www.workforceaustralia.gov.au/individuals/jobs/search?searchText=harvest
+2. Keywords: type “harvest”.
+3. Location: type your state (QLD, SA, VIC…), then pick a region from the list. You can add more than one.
+4. Hit Search and read the ads.
 
-Ask who's hiring near you, when the crop starts and how to apply.
+On a 417 or 462 visa and want another one? Not every job counts. Check the type of work and the postcode on immi.homeaffairs.gov.au before you say yes.
 
-Save this for your next farm job 🍒
+Save this for your next farm job.
 
 Eazy88: track your work days, free on the App Store: https://apps.apple.com/au/app/eazy88/id6759782986
 

@@ -1,0 +1,59 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 25.9
+ },
+ "audio": {
+  "lufs": -16.1,
+  "true_peak_dbfs": -4.5,
+  "share_below_150hz": 0.021,
+  "first_half_s_dbfs": -18.9,
+  "last_half_s_dbfs": -22.5,
+  "duration_s": 25.92
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {},
+ "vo": {
+  "p01": [
+   0.26,
+   3.314,
+   "Looking for farm work in Australia? Here's where to start."
+  ],
+  "p02": [
+   3.714,
+   6.645,
+   "Workforce Australia: the government's free job site."
+  ],
+  "p03": [
+   7.095,
+   8.742,
+   "In Keywords, type harvest."
+  ],
+  "p04": [
+   9.242,
+   11.916,
+   "In Location, type your state, then pick a region."
+  ],
+  "p05": [
+   12.666,
+   14.695,
+   "Hit search, and read the ads near you."
+  ],
+  "p06": [
+   15.245,
+   18.662,
+   "Want another Working Holiday visa? Not every job counts."
+  ],
+  "p07": [
+   19.012,
+   21.827,
+   "Check the work and the postcode with Home Affairs first."
+  ],
+  "p08": [
+   22.277,
+   24.004,
+   "Save this for your next farm job."
+  ]
+ }
+}
