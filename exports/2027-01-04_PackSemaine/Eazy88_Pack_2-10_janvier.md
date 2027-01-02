@@ -1,4 +1,4 @@
-# Semaine du 4 au 10 janvier 2027 : 14 vidéos à programmer
+# Du 2 au 10 janvier 2027 : 16 vidéos à poster ou à programmer
 
 Instagram est publié par Claude. Il te reste TikTok, YouTube et Facebook. Heures d'Adélaïde.
 
@@ -8,6 +8,103 @@ Instagram est publié par Claude. Il te reste TikTok, YouTube et Facebook. Heure
 - Meta Business Suite : Reel sur la Page Eazy88.
 
 Pour enregistrer une vidéo : ouvrir le lien, puis « Enregistrer la vidéo sous ».
+
+---
+
+## Samedi 2 janvier (ce soir), 18 h 35 : CactusPOV
+
+[Ouvrir la vidéo](https://raw.githubusercontent.com/Lucas2189/88-day-s/claude/eazy88-marketing-setup-iy0rc9/exports/2027-01-02_CactusPOV/Eazy88_TikTok_CactusPOV_A.mp4)
+
+**TikTok**
+```text
+First day back, Aussie boss edition 🌵🛻 Quick glossary:
+stinker = a really hot day
+smoko = a short break
+slip, slop, slap = shirt, sunscreen, hat (the classic sun-safety slogan)
+cactus = broken
+give us a bell = give me a call
+
+Send this to the mate who still needs a slang dictionary.
+
+Eazy88 · free app for backpackers in Australia, on the App Store.
+
+#australianslang #aussieslang #farmlife #backpackersaustralia #workingholiday
+```
+**YouTube : titre**
+```text
+POV: Your Aussie Boss, First Day Back After New Year #Shorts
+```
+**YouTube : description**
+```text
+First day back, Aussie boss edition 🌵🛻 Quick glossary:
+stinker = a really hot day
+smoko = a short break
+slip, slop, slap = shirt, sunscreen, hat (the classic sun-safety slogan)
+cactus = broken
+give us a bell = give me a call
+
+Send this to the mate who still needs a slang dictionary.
+
+Eazy88 · free app for backpackers in Australia, on the App Store: https://apps.apple.com/au/app/eazy88/id6759782986
+
+#australianslang #aussieslang #farmlife #backpackersaustralia #workingholiday
+```
+**Facebook**
+```text
+First day back, Aussie boss edition 🌵🛻 Quick glossary:
+stinker = a really hot day
+smoko = a short break
+slip, slop, slap = shirt, sunscreen, hat (the classic sun-safety slogan)
+cactus = broken
+give us a bell = give me a call
+
+Send this to the mate who still needs a slang dictionary.
+
+Eazy88 · free app for backpackers in Australia, on the App Store: https://apps.apple.com/au/app/eazy88/id6759782986
+
+#australianslang #aussieslang #farmlife #backpackersaustralia #workingholiday
+```
+
+---
+
+## Dimanche 3 janvier, 18 h 35 : SandPOV
+
+[Ouvrir la vidéo](https://raw.githubusercontent.com/Lucas2189/88-day-s/claude/eazy88-marketing-setup-iy0rc9/exports/2027-01-03_SandPOV/Eazy88_TikTok_SandPOV_A.mp4)
+
+**TikTok**
+```text
+One quick swim. Nine days of sand 🏖️🚐 In the bed, in the rice, in your ears… and then you open the side door.
+
+Send this to the mate with sand in their van.
+
+Eazy88 · free app for backpackers in Australia, on the App Store.
+
+#vanlife #vanlifeaustralia #beachlife #backpackersaustralia #workingholiday
+```
+**YouTube : titre**
+```text
+POV: You Parked at the Beach for One Swim #Shorts
+```
+**YouTube : description**
+```text
+One quick swim. Nine days of sand 🏖️🚐 In the bed, in the rice, in your ears… and then you open the side door.
+
+Send this to the mate with sand in their van.
+
+Eazy88 · free app for backpackers in Australia, on the App Store: https://apps.apple.com/au/app/eazy88/id6759782986
+
+#vanlife #vanlifeaustralia #beachlife #backpackersaustralia #workingholiday
+```
+**Facebook**
+```text
+One quick swim. Nine days of sand 🏖️🚐 In the bed, in the rice, in your ears… and then you open the side door.
+
+Send this to the mate with sand in their van.
+
+Eazy88 · free app for backpackers in Australia, on the App Store: https://apps.apple.com/au/app/eazy88/id6759782986
+
+#vanlife #vanlifeaustralia #beachlife #backpackersaustralia #workingholiday
+```
 
 ---
 
