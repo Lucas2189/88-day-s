@@ -1,0 +1,54 @@
+{
+ "probe": {
+  "video": "h264 1080x1920 30/1",
+  "audio": "aac 48000 Hz 2 ch",
+  "duration_s": 25.77
+ },
+ "audio": {
+  "lufs": -16.2,
+  "true_peak_dbfs": -4.4,
+  "share_below_150hz": 0.019,
+  "first_half_s_dbfs": -20.1,
+  "last_half_s_dbfs": -24.8,
+  "duration_s": 25.77
+ },
+ "loudness_fix_db": 0.0,
+ "text_outside_safe": {},
+ "vo": {
+  "p01": [
+   0.26,
+   3.203,
+   "It's 40 degrees on the farm. Do you have to keep picking?"
+  ],
+  "p02": [
+   3.553,
+   5.918,
+   "The law has no magic stop-work temperature."
+  ],
+  "p03": [
+   6.218,
+   10.659,
+   "But your boss has to manage the heat: water, shade, breaks, cooler hours."
+  ],
+  "p04": [
+   11.059,
+   15.52,
+   "And if you reasonably believe your health is at serious risk right now, you can stop."
+  ],
+  "p05": [
+   15.77,
+   19.049,
+   "Tell your boss straight away, and stay ready for a safer task."
+  ],
+  "p06": [
+   19.499,
+   21.841,
+   "Think it's heat stroke? Call triple zero."
+  ],
+  "p07": [
+   22.191,
+   23.782,
+   "Send this to a mate on a farm."
+  ]
+ }
+}

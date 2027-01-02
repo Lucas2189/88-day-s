@@ -86,6 +86,13 @@ def tame_lows(m, limit=0.075, fc=170):
     return np.fft.irfft(F * gain, len(m))
 
 
+def box_mean(x, n):
+    """Same result as np.convolve(x, np.ones(n) / n, "same"), by cumulative sum (a 30 s voice took minutes the direct way)."""
+    c = np.concatenate([[0.0], np.cumsum(x)])
+    k = np.arange(len(x)) + (n - 1) // 2
+    return (c[np.minimum(k, len(x) - 1) + 1] - c[np.maximum(k - n + 1, 0)]) / n
+
+
 def main():
     draft, name, out, work = sys.argv[1:5]
     vo_dir = next((a for a in sys.argv[5:] if not a.startswith("--")), None)
@@ -131,7 +138,7 @@ def main():
             i = int(vo[k][0] * SR)
             voice[i:i + len(a)] += a[: len(voice) - i]
         voice *= 0.9 / np.abs(voice).max()
-        env = np.convolve((np.abs(voice) > 0.02).astype(float), np.ones(SR // 4) / (SR // 4), "same")
+        env = box_mean((np.abs(voice) > 0.02).astype(float), SR // 4)
         bed = m * (1 - 0.55 * np.clip(env * 1.6, 0, 1)) * getattr(mod, "BED", 0.30)
         m = voice + bed
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-",

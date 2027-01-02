@@ -50,7 +50,7 @@ HIST = [
 ]
 STOCK = [
  ('2026-11-14_FirstShiftSetup', 'Just Landed in Australia? 3 Things to Sort Before Your First Shift', "3 choses à régler avant le premier shift", 'Conseil', 'Aucune trace de publication ; faits de novembre à revérifier avant de poster'),
- ('2026-11-17_PieceRates', 'Paid Per Bucket? You Still Get a Daily Minimum', 'Payé au seau : le minimum garanti', 'Argent', 'Aucune trace de publication ; faits de novembre à revérifier avant de poster'),
+ ('2026-11-17_PieceRates', 'Paid Per Bucket? You Still Get a Daily Minimum', 'Payé au seau : le minimum garanti', 'Argent', 'Jamais publiée ; remplacée par BucketPay (12 janv., midi)'),
  ('2026-11-19_Day1POV', 'POV: Day 1 of Your 88 Days Is Done… Only 87 to Go', 'Plus que 87 jours', 'Humour', 'Aucune trace de publication'),
 ]
 INFO = {  # en bref, thème
@@ -72,12 +72,14 @@ INFO = {  # en bref, thème
  'WordWar': ("Les mots qui changent d'un État à l'autre", 'Quiz / argot'), 'SwimABC': ('Où nager : A, B ou C ?', 'Conseil'), 'TwoDollars': ('La vérification à 2 $ avant le van', 'Van'), 'FourTexts': ('4 SMS à envoyer au patron', 'Conseil'),
  'HowYaGoing': ("« How ya going? » n'est pas une question", 'Quiz / argot'), 'Kevin4': ("Kevin, épisode 4 : les règles de l'auberge", 'Kevin'), 'LostMoney': ("L'argent oublié en partant", 'Argent'),
  'FarmQuiz': ("Quiz d'argot de la ferme", 'Quiz / argot'), 'TierList': ('5 façons de compter ses jours, classées', 'Eazy88'),
+ 'FarmHotline': ('Le numéro gratuit pour les jobs de ferme', 'Conseil'), 'BucketPay': ('Payé au seau : le minimum par jour', 'Argent'), 'JobAdFlags': ('SMS de ferme : drapeau rouge ou vert ?', 'Conseil'), 'OutbackSlot': ("Mets pause : ton prochain job dans l'outback", 'Humour'), 'CardFee': ('Fini les frais de carte bancaire', 'Argent'), 'FortyDegrees': ('40 °C à la ferme : faut-il continuer ?', 'Conseil'), 'Town312': ('POV : une ville de 312 habitants', 'Humour'),
 }
 TT_SEEN = {'ShortcutPOV', 'OneMoreRowPOV', 'RoomScamsReel'}                 # relevé TikTok du 12 déc.
 TT_MISSING = {'BeachSinkPOV', 'ProofOfWork', 'LastServoPOV', 'PayslipHuntPOV'}
 NOTE = {'FirstFarmShift': 'Boucle : coller la légende entière', 'FreeThings': 'Boucle : coller la légende entière', 'FourTexts': 'Boucle : coller la légende entière (les 4 SMS)',
         'SevenWeeks': 'À publier ce jour-là ; règle visa revérifiée avant', 'FirstDraw': 'À publier ce jour-là ; règle visa revérifiée avant',
-        'TwoDollars': 'Prix de 2 $ revérifié avant', 'LostMoney': 'Taxe de 65 % revérifiée avant'}
+        'TwoDollars': 'Prix de 2 $ revérifié avant', 'LostMoney': 'Taxe de 65 % revérifiée avant',
+        'FarmHotline': 'Numéro et horaires revérifiés avant', 'OutbackSlot': 'Boucle : « pause » = le jeu', 'CardFee': 'Règle revérifiée avant'}
 
 def media(folder):
     f = glob.glob(f'exports/{folder}/*_A.mp4') if folder else []
