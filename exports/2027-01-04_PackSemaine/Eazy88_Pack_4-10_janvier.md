@@ -567,6 +567,8 @@ Eazy88: track your work days, free on the App Store: https://apps.apple.com/au/a
 
 ## Dimanche 10 janvier, 18 h 35 : SevenWeeks
 
+**Attention, vidéo sur le visa :** elle n'est exacte que le 10 janvier. Ne la programme pas à l'avance : attends le message de Claude ce jour-là, qui revérifie la règle.
+
 [Ouvrir la vidéo](https://raw.githubusercontent.com/Lucas2189/88-day-s/claude/eazy88-marketing-setup-iy0rc9/exports/2027-01-10_SevenWeeks/Eazy88_TikTok_SevenWeeks_A.mp4)
 
 **TikTok**
